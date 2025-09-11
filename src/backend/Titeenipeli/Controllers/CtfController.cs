@@ -67,28 +67,14 @@ public class CtfController : ControllerBase
             Description = "Better luck next time"
         });
 
-
-        List<CtfFlag> activeCtfFlags;
-        if (guild.ActiveCtfFlags != null)
-        {
-            activeCtfFlags = JsonSerializer.Deserialize<List<CtfFlag>>(guild.ActiveCtfFlags) ?? [];
-        }
-        else
-        {
-            activeCtfFlags = [];
-        }
-
-        var match = activeCtfFlags?.FirstOrDefault(flag => flag.Id == ctfFlag.Id);
-        if (match is not null) return BadRequest(new ErrorResult
+        if (guild.ActiveCtfFlags.Contains(ctfFlag)) return BadRequest(new ErrorResult
         {
             Title = "Flag already used",
             Code = ErrorCode.InvalidCtfFlag,
             Description = "Good try"
         });
 
-        activeCtfFlags?.Add(ctfFlag);
-        var newFlags = JsonSerializer.Serialize(activeCtfFlags);
-        guild.ActiveCtfFlags = newFlags;
+        guild.ActiveCtfFlags.Add(ctfFlag);
         _guildRepositoryService.Update(guild);
         await _guildRepositoryService.SaveChangesAsync();
 
