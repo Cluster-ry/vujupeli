@@ -13,7 +13,5 @@ public class Guild : Entity
     public int FogOfWarDistance { get; set; }
     public int PixelBucketSize { get; set; }
     public float RateLimitPerPlayer { get; set; }
-    [Column(TypeName = "jsonb")]
-    [MaxLength(10024)]
-    public string? ActiveCtfFlags { get; set; }
+    public List<CtfFlag> ActiveCtfFlags { get; init; } = [];
 }

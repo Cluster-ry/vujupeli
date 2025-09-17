@@ -21,6 +21,9 @@ public class ApiDbContext : DbContext
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
+        modelBuilder.Entity<Guild>()
+                    .HasMany(guild => guild.ActiveCtfFlags)
+                    .WithMany();
     }
 
     public override int SaveChanges()

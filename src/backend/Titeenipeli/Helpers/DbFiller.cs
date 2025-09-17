@@ -29,7 +29,7 @@ public static class DbFiller
                 select new Guild
                 {
                     Name = name,
-                    ActiveCtfFlags = null,
+                    ActiveCtfFlags = [],
                     BaseRateLimit = gameOptions.PixelsPerMinutePerGuild,
                     PixelBucketSize = gameOptions.InitialPixelBucketSize,
                     FogOfWarDistance = gameOptions.FogOfWarDistance
