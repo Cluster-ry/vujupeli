@@ -1,36 +1,30 @@
 enum Guild {
     Nobody,
-    Tietokilta,
-    Algo,
-    Cluster,
-    OulunTietoteekkarit,
-    TietoTeekkarikilta,
-    Digit,
-    Sosa,
-    Date,
-    Tutti,
+    First,
+    Second,
+    Third,
+    Fourth,
+    Fifth,
+    Nth,
+    Alumni,
 }
 
 export const shortGuildName = (guild: Guild) => {
     switch (guild) {
-        case Guild.Tietokilta:
-            return "TiK";
-        case Guild.Algo:
-            return "Algo";
-        case Guild.Cluster:
-            return "Cluster";
-        case Guild.OulunTietoteekkarit:
-            return "OTiT";
-        case Guild.TietoTeekkarikilta:
-            return "TiTe";
-        case Guild.Digit:
-            return "Digit";
-        case Guild.Sosa:
-            return "Sosa";
-        case Guild.Date:
-            return "Date";
-        case Guild.Tutti:
-            return "Tutti";
+        case Guild.First:
+            return "First";
+        case Guild.Second:
+            return "Second";
+        case Guild.Third:
+            return "Third";
+        case Guild.Fourth:
+            return "Fourth";
+        case Guild.Fifth:
+            return "Fifth";
+        case Guild.Nth:
+            return "Nth";
+        case Guild.Alumni:
+            return "Alumni";
         default:
             return "Nobody";
     }
