@@ -15,31 +15,25 @@ public class Handlers(TelegramBotClient bot, BackendOptions backendOptions)
     private static readonly Dictionary<GuildName, string> GuildDict = new()
     {
         {
-            GuildName.Cluster, "Cluster (lappeen Ranta)"
+            GuildName.First, "Freshers (1st year)"
         },
         {
-            GuildName.OulunTietoteekkarit, "Otit (Oulu)"
+            GuildName.Second, "Freshers of tups (2nd year)"
         },
         {
-            GuildName.Digit, "Digit (Turku)"
+            GuildName.Third, "Third year (3rd year)"
         },
         {
-            GuildName.Date, "Date (Turku)"
+            GuildName.Fourth, "Date (4th year)"
         },
         {
-            GuildName.Tietokilta, "Tik (Otaniemi)"
+            GuildName.Fifth, "Tik (5th year)"
         },
         {
-            GuildName.Algo, "Algo (Jyväskylä)"
+            GuildName.Nth, "Legacy (Nth year)"
         },
         {
-            GuildName.Tutti, "Tutti (Vaasa)"
-        },
-        {
-            GuildName.Sosa, "Sosa (Lahti)"
-        },
-        {
-            GuildName.TietoTeekkarikilta, "TiTe (Tampere)"
+            GuildName.Alumni, "Completed studies (Alumni)"
         }
     };
 
@@ -50,24 +44,21 @@ public class Handlers(TelegramBotClient bot, BackendOptions backendOptions)
     private const string AcceptButton = "I Accept";
 
     // pre-assigned Keyboard buttons
-    private static readonly KeyboardButton ClusterButton = new(GuildDict[GuildName.Cluster]);
-    private static readonly KeyboardButton OtitButton = new(GuildDict[GuildName.OulunTietoteekkarit]);
-    private static readonly KeyboardButton DigitButton = new(GuildDict[GuildName.Digit]);
-    private static readonly KeyboardButton DateButton = new(GuildDict[GuildName.Date]);
-    private static readonly KeyboardButton TikButton = new(GuildDict[GuildName.Tietokilta]);
-    private static readonly KeyboardButton AlgoButton = new(GuildDict[GuildName.Algo]);
-    private static readonly KeyboardButton TuttiButton = new(GuildDict[GuildName.Tutti]);
-    private static readonly KeyboardButton SosaButton = new(GuildDict[GuildName.Sosa]);
-    private static readonly KeyboardButton TiTeButton = new(GuildDict[GuildName.TietoTeekkarikilta]);
+    private static readonly KeyboardButton FirstButton = new(GuildDict[GuildName.First]);
+    private static readonly KeyboardButton SecondButton = new(GuildDict[GuildName.Second]);
+    private static readonly KeyboardButton ThirdButton = new(GuildDict[GuildName.Third]);
+    private static readonly KeyboardButton FourthButton = new(GuildDict[GuildName.Fourth]);
+    private static readonly KeyboardButton FifthButton = new(GuildDict[GuildName.Fifth]);
+    private static readonly KeyboardButton NthButton = new(GuildDict[GuildName.Nth]);
+    private static readonly KeyboardButton AlumniButton = new(GuildDict[GuildName.Alumni]);
 
     // Build keyboards
     private static readonly ReplyKeyboardMarkup GuildKeyboard = new ReplyKeyboardMarkup(
     [ // This layout matches with how the keyboard is shown to the user
-        [ClusterButton],
-        [OtitButton, DigitButton],
-        [DateButton, TikButton],
-        [AlgoButton, TuttiButton],
-        [SosaButton, TiTeButton]
+        [FirstButton],
+        [SecondButton, ThirdButton],
+        [FourthButton, FifthButton],
+        [NthButton, AlumniButton]
     ]);
 
     // Each time a user interacts with the bot, this method is called

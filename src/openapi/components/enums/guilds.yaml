@@ -1,31 +1,30 @@
 codeGen: namedEnum
 type: string
 oneOf:
-  - const: Tietokilta
-    title: Tietokilta
-    description: Tietokilta
-  - const: Algo
-    title: Algo
-    description: Algo
-  - const: Cluster
-    title: Cluster
-    description: Cluster
-  - const: OulunTietoteekkarit
-    title: OulunTietoteekkarit
-    description: Oulun Tietoteekkarit
-  - const: TietoTeekkarikilta
-    title: TietoTeekkarikilta
-    description: TietoTeekkarikilta TiTe
-  - const: Digit
-    title: Digit
-    description: Digit
-  - const: Datateknologerna
-    title: Datateknologerna
-    description: Datateknologerna
-  - const: Sosa
-    title: Sosa
-  - const: Date
-    title: Date
-  - const: Tutti
-    title: Tutti
-    description: Software Students Association
+  - const: First
+    title: First
+    description: First year students aka freshers
+
+  - const: Second
+    title: First
+    description: Second year students
+
+  - const: Third
+    title: Third
+    description: Third year students
+
+  - const: Fourth
+    title: Foruth
+    description: Fourth year students
+
+  - const: Fifth
+    title: Fifth
+    description: Fifth year students
+
+  - const: Nth
+    title: Nth
+    description: Legacy students still studying
+
+  - const: Alumni
+    title: Alumni
+    description: Moved on
