@@ -54,8 +54,8 @@ export const LogoContainer = () => {
                     zIndex: 1,
                 }}
             >
-                <span>Clash of the Titens</span>
-                <span>2025</span>
+                <span>Cluster Vujupeli 2025</span>
+                <span>Aka Clash of the Titens v2</span>
             </div>
         </div>
     );
