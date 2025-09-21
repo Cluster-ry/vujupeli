@@ -4,15 +4,14 @@ import Modal from "../Modal/Modal";
 import { Instructions } from "../../models/ComponentData/Instructions";
 import InstructionsEntry from "./InstructionsEntry";
 import { FC, useCallback } from "react";
-import mFilesLogo from "../../assets/m_files.svg";
 import instructions1 from "../../assets/instructions/instructions_1.webp";
 import instructions2 from "../../assets/instructions/instructions_2.webp";
 
 const instructionsData: Instructions[] = [
     {
-        header: "May the best guild win!",
+        header: "May the best year win!",
         instructions: [
-            {text: "Help your guild win by clicking and conquering adjacent pixels", img: instructions1},
+            {text: "Help your year win by clicking and conquering adjacent pixels", img: instructions1},
             {text: "Conquer swathes of land by encircling areas", img: instructions2},
             {text: "Devastate your rivals by severing their pixels from their spawn points"},
             {text: "Keep an eye on your bucket points! Your guild needs momentum!"},
@@ -39,10 +38,6 @@ const InstructionsModal: FC = () => {
                             <InstructionsEntry key={instructionsEntry.header} {...instructionsEntry} />
                         ))}
                     </div>
-                </div>
-                <div className="sponsor-container">
-                    <h3>Sponsored by:</h3>
-                    <img className="icon" src={mFilesLogo}/>
                 </div>
             </div>
         </Modal>
