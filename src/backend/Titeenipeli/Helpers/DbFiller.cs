@@ -92,7 +92,7 @@ public static class DbFiller
             SpawnX = -10,
             SpawnY = -10,
             PowerUps = [],
-            AuthenticationToken = "MHrVvoXYtTrSaxfMAYvzaKAmLiXemiLP",
+            AuthenticationToken = "aAe8pDKiLLKGKsN32sxJMNaGpRd3djgc",
             TelegramId = "99",
             FirstName = "God",
             LastName = "",
