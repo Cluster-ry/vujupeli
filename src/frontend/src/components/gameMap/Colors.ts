@@ -12,13 +12,13 @@ import { User } from "../../models/User.ts";
  */
 const guildColorMapping: Record<Guild, HslaColour> = {
     [Guild.Nobody]: new HslaColour(0, 0, 0, 0),
-    [Guild.First]: new HslaColour(23, 100, 50),
-    [Guild.Second]: new HslaColour(75, 100, 50),
-    [Guild.Third]: new HslaColour(0, 100, 50),
-    [Guild.Fourth]: new HslaColour(94, 100, 50),
-    [Guild.Fifth]: new HslaColour(155, 100, 50),
-    [Guild.Nth]: new HslaColour(178, 100, 50),
-    [Guild.Alumni]: new HslaColour(240, 100, 50),
+    [Guild.Fux]: new HslaColour(23, 100, 50),
+    [Guild.Trainee]: new HslaColour(75, 100, 50),
+    [Guild.Junior]: new HslaColour(0, 100, 50),
+    [Guild.Mid]: new HslaColour(94, 100, 50),
+    [Guild.Senior]: new HslaColour(155, 100, 50),
+    [Guild.Overtime]: new HslaColour(178, 100, 50),
+    [Guild.Retirement]: new HslaColour(240, 100, 50),
 };
 const mapBorderColor = new HslaColour(44, 98, 50, 1);
 

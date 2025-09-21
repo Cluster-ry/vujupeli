@@ -23,8 +23,8 @@ public class CtfControllerTest
 {
     private static readonly Guild OwnGuild = new()
     {
-        Name = GuildName.Cluster,
-        ActiveCtfFlags = []
+        Name = GuildName.Fux,
+        ActiveCtfFlags = ""
     };
 
     private static readonly User CurrentUser = new()

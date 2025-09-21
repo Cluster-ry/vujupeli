@@ -15,25 +15,25 @@ public class Handlers(TelegramBotClient bot, BackendOptions backendOptions)
     private static readonly Dictionary<GuildName, string> GuildDict = new()
     {
         {
-            GuildName.First, "Freshers (1st year)"
+            GuildName.Fux, "25"
         },
         {
-            GuildName.Second, "Freshers of tups (2nd year)"
+            GuildName.Trainee, "24"
         },
         {
-            GuildName.Third, "Third year (3rd year)"
+            GuildName.Junior, "23"
         },
         {
-            GuildName.Fourth, "Date (4th year)"
+            GuildName.Mid, "22"
         },
         {
-            GuildName.Fifth, "Tik (5th year)"
+            GuildName.Senior, "21"
         },
         {
-            GuildName.Nth, "Legacy (Nth year)"
+            GuildName.Overtime, "Older"
         },
         {
-            GuildName.Alumni, "Completed studies (Alumni)"
+            GuildName.Retirement, "Completed studies"
         }
     };
 
@@ -44,13 +44,13 @@ public class Handlers(TelegramBotClient bot, BackendOptions backendOptions)
     private const string AcceptButton = "I Accept";
 
     // pre-assigned Keyboard buttons
-    private static readonly KeyboardButton FirstButton = new(GuildDict[GuildName.First]);
-    private static readonly KeyboardButton SecondButton = new(GuildDict[GuildName.Second]);
-    private static readonly KeyboardButton ThirdButton = new(GuildDict[GuildName.Third]);
-    private static readonly KeyboardButton FourthButton = new(GuildDict[GuildName.Fourth]);
-    private static readonly KeyboardButton FifthButton = new(GuildDict[GuildName.Fifth]);
-    private static readonly KeyboardButton NthButton = new(GuildDict[GuildName.Nth]);
-    private static readonly KeyboardButton AlumniButton = new(GuildDict[GuildName.Alumni]);
+    private static readonly KeyboardButton FirstButton = new(GuildDict[GuildName.Fux]);
+    private static readonly KeyboardButton SecondButton = new(GuildDict[GuildName.Trainee]);
+    private static readonly KeyboardButton ThirdButton = new(GuildDict[GuildName.Junior]);
+    private static readonly KeyboardButton FourthButton = new(GuildDict[GuildName.Mid]);
+    private static readonly KeyboardButton FifthButton = new(GuildDict[GuildName.Senior]);
+    private static readonly KeyboardButton NthButton = new(GuildDict[GuildName.Overtime]);
+    private static readonly KeyboardButton AlumniButton = new(GuildDict[GuildName.Retirement]);
 
     // Build keyboards
     private static readonly ReplyKeyboardMarkup GuildKeyboard = new ReplyKeyboardMarkup(

@@ -1,32 +1,32 @@
 enum Guild {
     Nobody,
-    First,
-    Second,
-    Third,
-    Fourth,
-    Fifth,
-    Nth,
-    Alumni,
+    Fux,
+    Trainee,
+    Junior,
+    Mid,
+    Senior,
+    Overtime,
+    Retirement,
 }
 
 export const shortGuildName = (guild: Guild) => {
     switch (guild) {
-        case Guild.First:
-            return "First";
-        case Guild.Second:
-            return "Second";
-        case Guild.Third:
-            return "Third";
-        case Guild.Fourth:
-            return "Fourth";
-        case Guild.Fifth:
-            return "Fifth";
-        case Guild.Nth:
-            return "Nth";
-        case Guild.Alumni:
-            return "Alumni";
+        case Guild.Fux:
+            return Guild[guild];
+        case Guild.Trainee:
+            return Guild[guild]
+        case Guild.Junior:
+            return Guild[guild];
+        case Guild.Mid:
+            return Guild[guild];
+        case Guild.Senior:
+            return Guild[guild];
+        case Guild.Overtime:
+            return Guild[guild];
+        case Guild.Retirement:
+            return Guild[guild];
         default:
-            return "Nobody";
+            return Guild[Guild.Nobody];
     }
 };
 
