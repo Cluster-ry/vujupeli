@@ -525,8 +525,7 @@ public static class DbFiller
 
     private static List<User> GetPerformanceTestUsers(ApiDbContext dbContext, GameOptions gameOptions)
     {
-        var guildNames = Enum.GetValues<GuildName>().ToList();
-        guildNames = guildNames.Skip(1).ToList();
+        var guildNames = Enum.GetValues<GuildName>().Skip(1).ToList();
 
         int id = 1;
         List<User> testUsers = [];
