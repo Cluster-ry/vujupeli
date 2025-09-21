@@ -27,7 +27,7 @@ func main() {
 			return err
 		}
 
-		containerRegistryName := "titeenipelitACR"
+		containerRegistryName := "vujupeli40vACR"
 		registry, err := containerregistry.NewRegistry(ctx, containerRegistryName, &containerregistry.RegistryArgs{
 			ResourceGroupName: resourceGroup.Name,
 			RegistryName:      pulumi.String(containerRegistryName),

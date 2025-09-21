@@ -29,7 +29,7 @@ func configure(ctx *pulumi.Context) (Config, error) {
 
 	out.K8sVersion = cfg.Get("k8sVersion")
 	if out.K8sVersion == "" {
-		out.K8sVersion = "1.31.2"
+		out.K8sVersion = "1.32.6"
 	}
 
 	generatedKeyPair, err := tls.NewPrivateKey(ctx, "ssh-key",
@@ -83,17 +83,17 @@ func configure(ctx *pulumi.Context) (Config, error) {
 
 	out.NodeSize = cfg.Get("nodeSize")
 	if out.NodeSize == "" {
-		out.NodeSize = "Standard_D4ads_v5"
+		out.NodeSize = "Standard_D4as_v6"
 	}
 
 	out.BackNodeSize = cfg.Get("BackNodeSize")
 	if out.BackNodeSize == "" {
-		out.BackNodeSize = "Standard_F4s_v2"
+		out.BackNodeSize = "Standard_F4as_v6"
 	}
 
 	out.BaseDomain = cfg.Get("domain")
 	if out.BaseDomain == "" {
-		out.BaseDomain = "titeen.it"
+		out.BaseDomain = "cluster40v.fi"
 	}
 
 	out.BaseConfigDomain = cfg.Get("configDomain")
@@ -103,7 +103,7 @@ func configure(ctx *pulumi.Context) (Config, error) {
 
 	out.ClusterName = cfg.Get("clusterName")
 	if out.ClusterName == "" {
-		out.ClusterName = "titeenipeli-k8s"
+		out.ClusterName = "vujupeli40v-k8s"
 	}
 
 	return out, nil

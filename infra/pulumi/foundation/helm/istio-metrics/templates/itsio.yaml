@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: ConfigMap
 metadata:
-  name: istio-shared-configmap-asm-1-23
+  name: istio-shared-configmap-asm-1-25
 data:
   mesh: |-
     enableTracing: true
