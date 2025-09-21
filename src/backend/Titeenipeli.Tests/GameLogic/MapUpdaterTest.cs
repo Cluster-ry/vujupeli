@@ -20,18 +20,18 @@ public class MapUpdaterTest
     // ReSharper disable InconsistentNaming
     private static readonly GuildPixel None = (null, false);
 
-    private static readonly GuildPixel Clus = (GuildName.Cluster, false);
-    private static readonly GuildPixel CLUS = (GuildName.Cluster, true);
+    private static readonly GuildPixel Clus = (GuildName.Fux, false);
+    private static readonly GuildPixel CLUS = (GuildName.Fux, true);
 
-    private static readonly GuildPixel Algo = (GuildName.Algo, false);
-    private static readonly GuildPixel ALGO = (GuildName.Algo, true);
+    private static readonly GuildPixel Algo = (GuildName.Junior, false);
+    private static readonly GuildPixel ALGO = (GuildName.Junior, true);
 
-    private static readonly GuildPixel TiKi = (GuildName.Tietokilta, false);
-    private static readonly GuildPixel TIKI = (GuildName.Tietokilta, true);
+    private static readonly GuildPixel TiKi = (GuildName.Trainee, false);
+    private static readonly GuildPixel TIKI = (GuildName.Trainee, true);
 
-    private static readonly GuildPixel Digi = (GuildName.Digit, false);
+    private static readonly GuildPixel Digi = (GuildName.Mid, false);
 
-    private static readonly GuildPixel DIGI = (GuildName.Digit, true);
+    private static readonly GuildPixel DIGI = (GuildName.Mid, true);
     // ReSharper restore InconsistentNaming
 
     [SetUp]
@@ -86,7 +86,7 @@ public class MapUpdaterTest
                     { None, Clus, Clus, Clus, Algo, Algo, None, Clus, Clus, None, None },
                     { Clus, Clus, None, Clus, Clus, Clus, None, Clus, None, None, Clus }
                 },
-                new[] { (GuildName.Cluster, new Coordinate(7, 8)) },
+                new[] { (GuildName.Fux, new Coordinate(7, 8)) },
                 new[,]
                 {
                     { None, CLUS, Clus, Clus, None, None, None, Clus, Clus, Clus, None },
@@ -107,7 +107,7 @@ public class MapUpdaterTest
                     { Clus, TiKi, Algo, None },
                     { Clus, Clus, Clus, Clus }
                 },
-                new[] { (GuildName.Cluster, new Coordinate(4, 3)) },
+                new[] { (GuildName.Fux, new Coordinate(4, 3)) },
                 new[,]
                 {
                     { Clus, Clus, CLUS, Clus },
@@ -125,7 +125,7 @@ public class MapUpdaterTest
                     { Clus, Algo, Clus, Clus, Clus },
                     { Clus, Clus, Clus, Clus, Clus }
                 },
-                new[] { (GuildName.Cluster, new Coordinate(2, 3)) },
+                new[] { (GuildName.Fux, new Coordinate(2, 3)) },
                 new[,]
                 {
                     { Clus, Clus, CLUS, Clus, Clus },
@@ -143,7 +143,7 @@ public class MapUpdaterTest
                     { Clus, Algo, Algo, None },
                     { Clus, Clus, Clus, Clus }
                 },
-                new[] { (GuildName.Cluster, new Coordinate(4, 3)) },
+                new[] { (GuildName.Fux, new Coordinate(4, 3)) },
                 new[,]
                 {
                     { Clus, Clus, CLUS, Clus },
@@ -160,7 +160,7 @@ public class MapUpdaterTest
                     { None, CLUS, TiKi, None },
                     { TIKI, TiKi, TiKi, TiKi }
                 },
-                new[] { (GuildName.Cluster, new Coordinate(2, 4)) },
+                new[] { (GuildName.Fux, new Coordinate(2, 4)) },
                 new[,]
                 {
                     { None, None, None, None },
@@ -185,125 +185,125 @@ public class MapUpdaterTest
                 },
                 new[]
                 {
-                    (GuildName.Cluster, new Coordinate(2, 1)),
-                    (GuildName.Tietokilta, new Coordinate(9, 10)),
-                    (GuildName.Algo, new Coordinate(1, 9)),
-                    (GuildName.Digit, new Coordinate(10, 2)),
+                    (GuildName.Fux, new Coordinate(2, 1)),
+                    (GuildName.Trainee, new Coordinate(9, 10)),
+                    (GuildName.Junior, new Coordinate(1, 9)),
+                    (GuildName.Mid, new Coordinate(10, 2)),
 
-                    (GuildName.Cluster, new Coordinate(3, 1)),
-                    (GuildName.Tietokilta, new Coordinate(8, 10)),
-                    (GuildName.Algo, new Coordinate(1, 8)),
-                    (GuildName.Digit, new Coordinate(10, 3)),
+                    (GuildName.Fux, new Coordinate(3, 1)),
+                    (GuildName.Trainee, new Coordinate(8, 10)),
+                    (GuildName.Junior, new Coordinate(1, 8)),
+                    (GuildName.Mid, new Coordinate(10, 3)),
 
-                    (GuildName.Cluster, new Coordinate(4, 1)),
-                    (GuildName.Tietokilta, new Coordinate(7, 10)),
-                    (GuildName.Algo, new Coordinate(2, 10)),
-                    (GuildName.Digit, new Coordinate(9, 3)),
+                    (GuildName.Fux, new Coordinate(4, 1)),
+                    (GuildName.Trainee, new Coordinate(7, 10)),
+                    (GuildName.Junior, new Coordinate(2, 10)),
+                    (GuildName.Mid, new Coordinate(9, 3)),
 
-                    (GuildName.Cluster, new Coordinate(4, 2)),
-                    (GuildName.Tietokilta, new Coordinate(6, 10)),
-                    (GuildName.Algo, new Coordinate(2, 8)),
-                    (GuildName.Digit, new Coordinate(9, 1)),
+                    (GuildName.Fux, new Coordinate(4, 2)),
+                    (GuildName.Trainee, new Coordinate(6, 10)),
+                    (GuildName.Junior, new Coordinate(2, 8)),
+                    (GuildName.Mid, new Coordinate(9, 1)),
 
-                    (GuildName.Cluster, new Coordinate(4, 3)),
-                    (GuildName.Tietokilta, new Coordinate(5, 10)),
-                    (GuildName.Algo, new Coordinate(3, 8)),
-                    (GuildName.Digit, new Coordinate(8, 1)),
+                    (GuildName.Fux, new Coordinate(4, 3)),
+                    (GuildName.Trainee, new Coordinate(5, 10)),
+                    (GuildName.Junior, new Coordinate(3, 8)),
+                    (GuildName.Mid, new Coordinate(8, 1)),
 
-                    (GuildName.Cluster, new Coordinate(4, 4)),
-                    (GuildName.Tietokilta, new Coordinate(4, 10)),
-                    (GuildName.Algo, new Coordinate(3, 9)),
-                    (GuildName.Digit, new Coordinate(7, 1)),
+                    (GuildName.Fux, new Coordinate(4, 4)),
+                    (GuildName.Trainee, new Coordinate(4, 10)),
+                    (GuildName.Junior, new Coordinate(3, 9)),
+                    (GuildName.Mid, new Coordinate(7, 1)),
 
-                    (GuildName.Cluster, new Coordinate(1, 2)),
-                    (GuildName.Tietokilta, new Coordinate(3, 10)),
-                    (GuildName.Algo, new Coordinate(4, 9)),
-                    (GuildName.Digit, new Coordinate(7, 2)),
+                    (GuildName.Fux, new Coordinate(1, 2)),
+                    (GuildName.Trainee, new Coordinate(3, 10)),
+                    (GuildName.Junior, new Coordinate(4, 9)),
+                    (GuildName.Mid, new Coordinate(7, 2)),
 
-                    (GuildName.Cluster, new Coordinate(1, 3)),
-                    (GuildName.Tietokilta, new Coordinate(2, 10)),
-                    (GuildName.Algo, new Coordinate(4, 10)),
-                    (GuildName.Digit, new Coordinate(8, 3)),
+                    (GuildName.Fux, new Coordinate(1, 3)),
+                    (GuildName.Trainee, new Coordinate(2, 10)),
+                    (GuildName.Junior, new Coordinate(4, 10)),
+                    (GuildName.Mid, new Coordinate(8, 3)),
 
-                    (GuildName.Cluster, new Coordinate(3, 4)),
-                    (GuildName.Tietokilta, new Coordinate(10, 9)),
-                    (GuildName.Algo, new Coordinate(5, 9)),
-                    (GuildName.Digit, new Coordinate(6, 1)),
+                    (GuildName.Fux, new Coordinate(3, 4)),
+                    (GuildName.Trainee, new Coordinate(10, 9)),
+                    (GuildName.Junior, new Coordinate(5, 9)),
+                    (GuildName.Mid, new Coordinate(6, 1)),
 
-                    (GuildName.Cluster, new Coordinate(2, 4)),
-                    (GuildName.Tietokilta, new Coordinate(10, 8)),
-                    (GuildName.Algo, new Coordinate(6, 9)),
-                    (GuildName.Digit, new Coordinate(5, 1)),
+                    (GuildName.Fux, new Coordinate(2, 4)),
+                    (GuildName.Trainee, new Coordinate(10, 8)),
+                    (GuildName.Junior, new Coordinate(6, 9)),
+                    (GuildName.Mid, new Coordinate(5, 1)),
 
-                    (GuildName.Cluster, new Coordinate(5, 2)),
-                    (GuildName.Tietokilta, new Coordinate(10, 7)),
-                    (GuildName.Algo, new Coordinate(7, 9)),
-                    (GuildName.Digit, new Coordinate(4, 1)),
+                    (GuildName.Fux, new Coordinate(5, 2)),
+                    (GuildName.Trainee, new Coordinate(10, 7)),
+                    (GuildName.Junior, new Coordinate(7, 9)),
+                    (GuildName.Mid, new Coordinate(4, 1)),
 
-                    (GuildName.Cluster, new Coordinate(5, 1)),
-                    (GuildName.Tietokilta, new Coordinate(9, 7)),
-                    (GuildName.Algo, new Coordinate(7, 10)),
-                    (GuildName.Digit, new Coordinate(8, 4)),
+                    (GuildName.Fux, new Coordinate(5, 1)),
+                    (GuildName.Trainee, new Coordinate(9, 7)),
+                    (GuildName.Junior, new Coordinate(7, 10)),
+                    (GuildName.Mid, new Coordinate(8, 4)),
 
-                    (GuildName.Cluster, new Coordinate(4, 5)),
-                    (GuildName.Tietokilta, new Coordinate(8, 7)),
-                    (GuildName.Algo, new Coordinate(1, 7)),
-                    (GuildName.Digit, new Coordinate(8, 5)),
+                    (GuildName.Fux, new Coordinate(4, 5)),
+                    (GuildName.Trainee, new Coordinate(8, 7)),
+                    (GuildName.Junior, new Coordinate(1, 7)),
+                    (GuildName.Mid, new Coordinate(8, 5)),
 
-                    (GuildName.Cluster, new Coordinate(4, 6)),
-                    (GuildName.Tietokilta, new Coordinate(7, 7)),
-                    (GuildName.Algo, new Coordinate(1, 6)),
-                    (GuildName.Digit, new Coordinate(7, 5)),
+                    (GuildName.Fux, new Coordinate(4, 6)),
+                    (GuildName.Trainee, new Coordinate(7, 7)),
+                    (GuildName.Junior, new Coordinate(1, 6)),
+                    (GuildName.Mid, new Coordinate(7, 5)),
 
-                    (GuildName.Cluster, new Coordinate(3, 6)),
-                    (GuildName.Tietokilta, new Coordinate(7, 8)),
-                    (GuildName.Algo, new Coordinate(2, 6)),
-                    (GuildName.Digit, new Coordinate(6, 5)),
+                    (GuildName.Fux, new Coordinate(3, 6)),
+                    (GuildName.Trainee, new Coordinate(7, 8)),
+                    (GuildName.Junior, new Coordinate(2, 6)),
+                    (GuildName.Mid, new Coordinate(6, 5)),
 
-                    (GuildName.Cluster, new Coordinate(2, 5)),
-                    (GuildName.Tietokilta, new Coordinate(7, 9)),
-                    (GuildName.Algo, new Coordinate(3, 7)),
-                    (GuildName.Digit, new Coordinate(6, 4)),
+                    (GuildName.Fux, new Coordinate(2, 5)),
+                    (GuildName.Trainee, new Coordinate(7, 9)),
+                    (GuildName.Junior, new Coordinate(3, 7)),
+                    (GuildName.Mid, new Coordinate(6, 4)),
 
-                    (GuildName.Cluster, new Coordinate(5, 6)),
-                    (GuildName.Tietokilta, new Coordinate(6, 7)),
-                    (GuildName.Algo, new Coordinate(2, 10)),
-                    (GuildName.Digit, new Coordinate(6, 3)),
+                    (GuildName.Fux, new Coordinate(5, 6)),
+                    (GuildName.Trainee, new Coordinate(6, 7)),
+                    (GuildName.Junior, new Coordinate(2, 10)),
+                    (GuildName.Mid, new Coordinate(6, 3)),
 
-                    (GuildName.Cluster, new Coordinate(6, 6)),
-                    (GuildName.Tietokilta, new Coordinate(5, 7)),
-                    (GuildName.Algo, new Coordinate(5, 8)),
-                    (GuildName.Digit, new Coordinate(6, 2)),
+                    (GuildName.Fux, new Coordinate(6, 6)),
+                    (GuildName.Trainee, new Coordinate(5, 7)),
+                    (GuildName.Junior, new Coordinate(5, 8)),
+                    (GuildName.Mid, new Coordinate(6, 2)),
 
-                    (GuildName.Cluster, new Coordinate(7, 6)),
-                    (GuildName.Tietokilta, new Coordinate(10, 6)),
-                    (GuildName.Algo, new Coordinate(4, 7)),
-                    (GuildName.Digit, new Coordinate(9, 5)),
+                    (GuildName.Fux, new Coordinate(7, 6)),
+                    (GuildName.Trainee, new Coordinate(10, 6)),
+                    (GuildName.Junior, new Coordinate(4, 7)),
+                    (GuildName.Mid, new Coordinate(9, 5)),
 
-                    (GuildName.Cluster, new Coordinate(7, 5)),
-                    (GuildName.Tietokilta, new Coordinate(10, 5)),
-                    (GuildName.Algo, new Coordinate(3, 10)),
-                    (GuildName.Digit, new Coordinate(10, 4)),
+                    (GuildName.Fux, new Coordinate(7, 5)),
+                    (GuildName.Trainee, new Coordinate(10, 5)),
+                    (GuildName.Junior, new Coordinate(3, 10)),
+                    (GuildName.Mid, new Coordinate(10, 4)),
 
-                    (GuildName.Cluster, new Coordinate(7, 4)),
-                    (GuildName.Tietokilta, new Coordinate(8, 6)),
-                    (GuildName.Algo, new Coordinate(1, 5)),
-                    (GuildName.Digit, new Coordinate(9, 6)),
+                    (GuildName.Fux, new Coordinate(7, 4)),
+                    (GuildName.Trainee, new Coordinate(8, 6)),
+                    (GuildName.Junior, new Coordinate(1, 5)),
+                    (GuildName.Mid, new Coordinate(9, 6)),
 
-                    (GuildName.Cluster, new Coordinate(7, 3)),
-                    (GuildName.Tietokilta, new Coordinate(9, 5)),
-                    (GuildName.Algo, new Coordinate(1, 4)),
-                    (GuildName.Digit, new Coordinate(8, 6)),
+                    (GuildName.Fux, new Coordinate(7, 3)),
+                    (GuildName.Trainee, new Coordinate(9, 5)),
+                    (GuildName.Junior, new Coordinate(1, 4)),
+                    (GuildName.Mid, new Coordinate(8, 6)),
 
-                    (GuildName.Cluster, new Coordinate(6, 2)),
-                    (GuildName.Tietokilta, new Coordinate(8, 5)),
-                    (GuildName.Algo, new Coordinate(6, 8)),
-                    (GuildName.Digit, new Coordinate(5, 1)),
+                    (GuildName.Fux, new Coordinate(6, 2)),
+                    (GuildName.Trainee, new Coordinate(8, 5)),
+                    (GuildName.Junior, new Coordinate(6, 8)),
+                    (GuildName.Mid, new Coordinate(5, 1)),
 
-                    (GuildName.Cluster, new Coordinate(6, 1)),
-                    (GuildName.Tietokilta, new Coordinate(7, 6)),
-                    (GuildName.Algo, new Coordinate(6, 7)),
-                    (GuildName.Digit, new Coordinate(7, 3))
+                    (GuildName.Fux, new Coordinate(6, 1)),
+                    (GuildName.Trainee, new Coordinate(7, 6)),
+                    (GuildName.Junior, new Coordinate(6, 7)),
+                    (GuildName.Mid, new Coordinate(7, 3))
                 },
                 new[,]
                 {
@@ -328,7 +328,7 @@ public class MapUpdaterTest
                     { None, None, None, None, None },
                     { ALGO, None, None, None, TIKI }
                 },
-                new[] { (GuildName.Tietokilta, new Coordinate(4, 5)) },
+                new[] { (GuildName.Trainee, new Coordinate(4, 5)) },
                 new[,]
                 {
                     { CLUS, Clus, None, None, DIGI },
@@ -347,7 +347,7 @@ public class MapUpdaterTest
                     { None, None, None, None, None },
                     { None, None, None, None, ALGO }
                 },
-                new[] { (GuildName.Algo, new Coordinate(4, 5)) },
+                new[] { (GuildName.Junior, new Coordinate(4, 5)) },
                 new[,]
                 {
                     { None, None, CLUS, None, None },
@@ -366,7 +366,7 @@ public class MapUpdaterTest
                     { None, None, None, None, None },
                     { None, None, None, None, None }
                 },
-                new[] { (GuildName.Cluster, new Coordinate(4, 2)) },
+                new[] { (GuildName.Fux, new Coordinate(4, 2)) },
                 new[,]
                 {
                     { None, None, None, None, None },

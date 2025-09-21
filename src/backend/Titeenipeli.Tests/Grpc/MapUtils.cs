@@ -54,11 +54,11 @@ public static class MapUtils
         foreach (IncrementalMapUpdate update in updates)
         {
             int userId;
-            if (update.Guild == PixelGuild.Cluster)
+            if (update.Guild == PixelGuild.Fux)
             {
                 userId = MapUpdateProcessorTest.Own;
             }
-            else if (update.Guild == PixelGuild.Tietokilta)
+            else if (update.Guild == PixelGuild.Junior)
             {
                 userId = MapUpdateProcessorTest.Oth;
             }

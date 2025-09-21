@@ -48,16 +48,16 @@ public class MapUpdateProcessorTest
 
     private static readonly Guild OwnGuild = new()
     {
-        Name = GuildName.Cluster,
+        Name = GuildName.Fux,
         FogOfWarDistance = FogOfWarDistance,
-        ActiveCtfFlags = []
     };
+    
     private static readonly Guild OtherGuild = new()
     {
-        Name = GuildName.Tietokilta,
-        FogOfWarDistance = FogOfWarDistance,
-        ActiveCtfFlags = []
+        Name = GuildName.Trainee,
+        FogOfWarDistance = FogOfWarDistance
     };
+    
     private static readonly User CurrentUser = new()
     {
         Id = 1,
