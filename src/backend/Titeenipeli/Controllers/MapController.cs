@@ -104,7 +104,7 @@ public class MapController : ControllerBase
         if (!await _mapUpdaterService.PlacePixel(globalCoordinate, user))
         {
             string description = new Random().NextInt64(100) == 69
-                ? "Have a token #I_DONT_KNOW_THE_RULES"
+                ? "Have a token #HOW_TO_PLACE_PIXELS"
                 : "Try another pixel";
 
             var error = new ErrorResult

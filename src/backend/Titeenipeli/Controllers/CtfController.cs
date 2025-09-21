@@ -46,7 +46,7 @@ public class CtfController : ControllerBase
     [HttpGet]
     public IActionResult GetCtf()
     {
-        return Ok("#GOOD_FOR_YOU");
+        return Ok("#GET_FLAG_CAPTURED");
     }
 
     [HttpPost]
@@ -130,7 +130,7 @@ public class CtfController : ControllerBase
             "You rock! Time to update your social media status.",
             "Flag secured! Now you can finally take that nap.",
             "The cake is a lie, but not this ctf flag!",
-            "You did it! You finally got a ctf token right! Hooray! #WeAreProudOfYou",
+            "You did it! You finally got a ctf token right! Hooray! #CtfAreFun",
             "You know there is no prize for this, right? Just bragging rights.",
             "You know that there other stuff to do at Vujuweek'? Like, you know, socialize?",
             "You know that you can't actually eat the flag, right?",
