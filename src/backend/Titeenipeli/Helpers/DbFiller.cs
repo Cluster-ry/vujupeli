@@ -21,9 +21,10 @@ public static class DbFiller
         if (!dbContext.Guilds.Any())
         {
             List<Guild> guilds = [];
-            var guildNames = Enum.GetValues<GuildName>().ToList();
-            // Skip Nobody.
-            guildNames = guildNames.Skip(1).ToList();
+            
+            // Guilds but skip nobody
+            var guildNames = Enum.GetValues<GuildName>().Skip(1).ToList();
+
             guilds.AddRange(
                 from GuildName name in guildNames
                 select new Guild
