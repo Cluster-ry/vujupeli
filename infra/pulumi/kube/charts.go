@@ -71,7 +71,7 @@ func buildCharts(
 	_, err = helm.NewRelease(ctx, "external-dns", &helm.ReleaseArgs{
 		Chart:     pulumi.String("external-dns"),
 		Name:      pulumi.String("external-dns"),
-		Version:   pulumi.String("1.15.0"),
+		Version:   pulumi.String("1.19.0"),
 		Namespace: pulumi.String("external-dns"),
 		RepositoryOpts: helm.RepositoryOptsArgs{
 			Repo: pulumi.String("https://kubernetes-sigs.github.io/external-dns/"),
@@ -154,7 +154,7 @@ func buildCharts(
 			"service": pulumi.Map{
 				"annotations": pulumi.Map{
 					"service.beta.kubernetes.io/azure-pip-name": publicIpName,
-					"external-dns.alpha.kubernetes.io/hostname": pulumi.String("traefik.peli.cluster2017.fi,grafana.peli.cluster2017.fi,peli.titeen.it"),
+					"external-dns.alpha.kubernetes.io/hostname": pulumi.String("traefik.peli.cluster2017.fi,grafana.peli.cluster2017.fi,peli.cluster40v.fi"),
 				},
 			},
 			"ingressRoute": pulumi.Map{
@@ -256,8 +256,8 @@ func buildCharts(
 		Values: pulumi.Map{
 			"databaseName":      pulumi.String("titepelidb"),
 			"databaseUserName":  pulumi.String("tite"),
-			"hostedZoneName":    pulumi.String("peli.titeen.it"),
-			"gameUrl":           pulumi.String("peli.titeen.it"),
+			"hostedZoneName":    pulumi.String("peli.cluster40v.fi"),
+			"gameUrl":           pulumi.String("peli.cluster40v.fi"),
 			"botToken":          botToken.Result,
 			"jwtSecret":         jwtSecret.Result,
 			"jwtEncryption":     jwtEncryption.Result,
