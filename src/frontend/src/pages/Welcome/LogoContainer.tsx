@@ -55,7 +55,7 @@ export const LogoContainer = () => {
                 }}
             >
                 <span>Cluster Vujupeli 2025</span>
-                <span>Aka Clash of the Titens v2</span>
+                <span>Aka Clash of the Titens round 2</span>
             </div>
         </div>
     );

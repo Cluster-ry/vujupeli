@@ -21,9 +21,10 @@ public static class DbFiller
         if (!dbContext.Guilds.Any())
         {
             List<Guild> guilds = [];
-            var guildNames = Enum.GetValues<GuildName>().ToList();
-            // Skip Nobody.
-            guildNames = guildNames.Skip(1).ToList();
+            
+            // Guilds but skip nobody
+            var guildNames = Enum.GetValues<GuildName>().Skip(1).ToList();
+
             guilds.AddRange(
                 from GuildName name in guildNames
                 select new Guild
@@ -91,7 +92,7 @@ public static class DbFiller
             SpawnX = -10,
             SpawnY = -10,
             PowerUps = [],
-            AuthenticationToken = "MHrVvoXYtTrSaxfMAYvzaKAmLiXemiLP",
+            AuthenticationToken = "aAe8pDKiLLKGKsN32sxJMNaGpRd3djgc",
             TelegramId = "99",
             FirstName = "God",
             LastName = "",
@@ -179,272 +180,343 @@ public static class DbFiller
         [
             new CtfFlag
             {
-                Token = "#FGSTLBGXM3YB7USWS28KE2JV9Z267L48",
+                // TOBE Hidden
+                Token = "#Mulberry-Conceal-Handsfree-Coastal-Squiggle",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Binary,
-                    Name = PowerUps.Binary.ToString(),
+                    Name = nameof(PowerUps.Binary),
                     Directed = true,
                 }
             },
             new CtfFlag
             {
-                Token = "#COMMAND_NOT_FOUND",
+                // From Titeenipeli.Bot
+                Token = "#404_COMMAND_NOT_FOUND",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Binary,
-                    Name = PowerUps.Binary.ToString(),
+                    Name = nameof(PowerUps.Binary),
                     Directed = true,
                 }
             },
             new CtfFlag
             {
-                Token = "#RUUSU_KASVAA_MUN_SYDÄMMESSÄNI",
+                // From Titeenipeli.Bot
+                Token = "#ULIULIUU_RUUSU",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Ruusu,
-                    Name = PowerUps.Ruusu.ToString(),
+                    Name = nameof(PowerUps.Ruusu),
                     Directed = false,
                 }
             },
             new CtfFlag
             {
-                Token = "#GOOD_FOR_YOU",
+                // From CtfController
+                Token = "#GET_FLAG_CAPTURED",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Siika,
-                    Name = PowerUps.Siika.ToString(),
+                    Name = nameof(PowerUps.Siika),
                     Directed = true,
                 }
             },
             new CtfFlag
             {
-                Token = "#WeAreProudOfYou",
+                // From CtfController
+                Token = "#CtfAreFun",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Heart,
-                    Name = PowerUps.Heart.ToString(),
+                    Name = nameof(PowerUps.Heart),
                     Directed = false,
                 }
             },
-            new CtfFlag { Token = "#I_DONT_KNOW_THE_RULES", BaserateMultiplier = 1.2f },
             new CtfFlag
             {
+                // From MapController
+                Token = "#HOW_TO_PLACE_PIXELS", 
+                BaserateMultiplier = 1.2f
+            },
+            new CtfFlag
+            {
+                // From looking at titeenipeli25 repository
                 Token = "#TÄLLÄ_EI_SAA_POWER_UPIA",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Dino,
-                    Name = PowerUps.Dino.ToString(),
+                    Name = nameof(PowerUps.Dino),
                     Directed = false,
                 }
             },
             new CtfFlag
             {
+                // From looking at titeenipeli25 repository
                 Token = "#TÄLLÄ_SAA",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Bottle,
-                    Name = PowerUps.Bottle.ToString(),
+                    Name = nameof(PowerUps.Bottle),
                     Directed = true,
                 }
             },
             new CtfFlag
             {
-                Token = "#ARE_YOU_SURE?",
+                //TOBE Hidden
+                Token = "#Outbreak-Hesitant-Splice-Relish-Hurray",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.SpaceInvader,
-                    Name = PowerUps.SpaceInvader.ToString(),
+                    Name = nameof(PowerUps.SpaceInvader),
                     Directed = false,
                 }
             },
             new CtfFlag
             {
+                // From looking at titeenipeli25 repository
                 Token = "#OH_YOU_FOUND_THIS?",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.SpaceInvader,
-                    Name = PowerUps.SpaceInvader.ToString(),
+                    Name = nameof(PowerUps.SpaceInvader),
                     Directed = false,
                 }
             },
-            new CtfFlag { Token = "#TITEENIJAMIT2025", FogOfWarIncrease = 1 },
-            new CtfFlag { Token = "#muinaistenroomal4istentavo1n", BucketSizeIncrease = 3 },
             new CtfFlag
             {
-                Token = "#DiYgzPKLRjvJmiWa",
+                // From fun meme
+                // TOBE Hidden
+                Token = "#VOIPOJATMITKAJAMIT", 
+                FogOfWarIncrease = 1
+            },
+            new CtfFlag
+            {
+                //TOBE Hidden
+                Token = "#Defacing-Compound-Overdress-Moving-Voucher", 
+                BucketSizeIncrease = 3
+            },
+            new CtfFlag
+            {
+                //TOBE Hidden
+                Token = "#Mandarin-Oppressor-Hut-Maroon-Selection",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.IsoL,
-                    Name = PowerUps.IsoL.ToString(),
+                    Name = nameof(PowerUps.IsoL),
                     Directed = true,
                 }
             },
             new CtfFlag
             {
-                Token = "#oZgaUGMKrSiyNhad",
+                //TOBE Hidden
+                Token = "#Dangle-Bust-Washer-Resume-Scruffy",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Bottle,
-                    Name = PowerUps.Bottle.ToString(),
+                    Name = nameof(PowerUps.Bottle),
                     Directed = false,
                 }
             },
             new CtfFlag
             {
-                Token = "#LjBFDNbrjKyXGdaN",
+                //TOBE Hidden
+                Token = "#Shrouded-Exonerate-Ducktail-Taste-Chlorine",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Gem,
-                    Name = PowerUps.Gem.ToString(),
+                    Name = nameof(PowerUps.Gem),
                     Directed = false,
                 }
             },
-            new CtfFlag { Token = "#zRdDdUGrYdtQWnEh", BucketSizeIncrease = 10 },
             new CtfFlag
             {
-                Token = "#qoEgKzHALknkGRee",
+                //TOBE Hidden
+                Token = "#Elective-Uncolored-Bootie-Expectant-Amendment", 
+                BucketSizeIncrease = 10
+            },
+            new CtfFlag
+            {
+                //TOBE Hidden
+                Token = "#Unhappy-Schilling-Upside-Sitter-Undying",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Star,
-                    Name = PowerUps.Star.ToString(),
+                    Name = nameof(PowerUps.Star),
                     Directed = true,
                 }
             },
             new CtfFlag
             {
-                Token = "#fTrCSPxDPxfajYmq",
+                //TOBE Hidden
+                Token = "#Robbing-Delete-Copier-Hypnoses-Atop",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Heart,
-                    Name = PowerUps.Heart.ToString(),
+                    Name = nameof(PowerUps.Heart),
                     Directed = false,
                 }
             },
             new CtfFlag
             {
-                Token = "#pyQawhWNuhvhpQCt",
+                //TOBE Hidden
+                Token = "#Unfair-Hydration-Thirsty-Dealer-Quench",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Siika,
-                    Name = PowerUps.Siika.ToString(),
+                    Name = nameof(PowerUps.Siika),
                     Directed = true,
                 }
             },
-            new CtfFlag { Token = "#JpoHCiDpWKrgzsRL", BaserateMultiplier = 1.1f },
-            new CtfFlag { Token = "#hwGtrdNWVzYvCodV", BaserateMultiplier = 1.1f },
             new CtfFlag
             {
-                Token = "#FHZaqUaZCmrNQALU",
+                //TOBE Hidden
+                Token = "#Encore-Excavate-Overhang-Flaky-False", 
+                BaserateMultiplier = 1.1f
+            },
+            new CtfFlag
+            {
+                //TOBE Hidden
+                Token = "#Certainly-Dyslexic-Bronzing-Wispy-Exuberant", 
+                BaserateMultiplier = 1.1f
+            },
+            new CtfFlag
+            {
+                //TOBE Hidden
+                Token = "#Perky-Cannabis-Movable-Handprint-Anger",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Bottle,
-                    Name = PowerUps.Bottle.ToString(),
+                    Name = nameof(PowerUps.Bottle),
                     Directed = true,
                 }
             },
             new CtfFlag
             {
-                Token = "#ZKzsxjzXBKgSouSQ",
+                //TOBE Hidden
+                Token = "#Angling-Jaws-Construct-Direction-Champion",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Dino,
-                    Name = PowerUps.Dino.ToString(),
+                    Name = nameof(PowerUps.Dino),
                     Directed = false,
                 }
             },
             new CtfFlag
             {
-                Token = "#vDyHCnxENDjhJjui",
+                //TOBE Hidden
+                Token = "#Cherisher-Bubbling-Ignore-Wispy-Prideful",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Gem,
-                    Name = PowerUps.Gem.ToString(),
+                    Name = nameof(PowerUps.Gem),
                     Directed = false,
                 }
             },
-            new CtfFlag { Token = "#tFUXMdvwVDWckyeA", BucketSizeIncrease = 5 },
-            new CtfFlag { Token = "#VjTSYcnUhzbAqwPS", BaserateMultiplier = 1.3f },
             new CtfFlag
             {
-                Token = "#gTxnCQCrzPfBpYce",
+                //TOBE Hidden
+                Token = "#Delighted-Lazily-Marsupial-Aggregate-Armhole", 
+                BucketSizeIncrease = 5
+            },
+            new CtfFlag
+            {
+                //TOBE Hidden
+                Token = "#Mule-Dimmer-Overfull-Amenity-Strongly", 
+                BaserateMultiplier = 1.3f
+            },
+            new CtfFlag
+            {
+                //TOBE Hidden
+                Token = "#Junkie-Kindle-Shout-Blunderer-Buffed",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.SpaceInvader,
-                    Name = PowerUps.SpaceInvader.ToString(),
+                    Name = nameof(PowerUps.SpaceInvader),
                     Directed = false,
                 }
             },
             new CtfFlag
             {
-                Token = "#BToASAZDhyQqnLew",
+                //TOBE Hidden
+                Token = "#Stencil-Plutonium-Untruth-Polyester-Jam",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Binary,
-                    Name = PowerUps.Binary.ToString(),
+                    Name = nameof(PowerUps.Binary),
                     Directed = false,
                 }
             },
             new CtfFlag
             {
-                Token = "#itiaapfkGrbvzwtL",
+                //TOBE Hidden
+                Token = "#Lethargy-Shadiness-Thicken-Handgrip-Angriness",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Binary,
-                    Name = PowerUps.Binary.ToString(),
+                    Name = nameof(PowerUps.Binary),
                     Directed = true,
                 }
             },
-            new CtfFlag { Token = "#ZjnJFxkiNwdstvYQ", BucketSizeIncrease = 5 },
-            new CtfFlag { Token = "#WbndZQmZGfXAJCMD", BaserateMultiplier = 1.5f },
-            new CtfFlag { Token = "#birktyMvnUAhKrfN", FogOfWarIncrease = 1 },
             new CtfFlag
             {
-                Token = "#TITYÄÄNIKIRVES",
+                //TOBE Hidden
+                Token = "#Gibberish-Squall-Nursery-Unequal-Product", 
+                BucketSizeIncrease = 5
+            },
+            new CtfFlag
+            {
+                //TOBE Hidden
+                Token = "#Unlikable-Excavator-Handbag-Attain-Zoning",
+                BaserateMultiplier = 1.5f
+            },
+            new CtfFlag
+            {
+                //TOBE Hidden
+                Token = "#Wharf-Cussed-Monetize-Armband-Smoked",
+                FogOfWarIncrease = 1
+            },
+            new CtfFlag
+            {
+                //TOBE Hidden
+                Token = "#VELHONSAUVA",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Titeenikirves,
-                    Name = PowerUps.Titeenikirves.ToString(),
+                    Name = nameof(PowerUps.Titeenikirves),
                     Directed = true,
                 }
             },
             new CtfFlag
             {
-                Token = "#MFilesSponsorsTiteenit",
-                Powerup = new PowerUp
-                {
-                    PowerId = (int)PowerUps.MFiles,
-                    Name = PowerUps.MFiles.ToString(),
-                    Directed = false,
-                }
-            },
-            new CtfFlag
-            {
-                Token = "#43EHAJBKPOAH3GKAJ53C",
+                //TOBE Hidden
+                Token = "#Wharf-Cussed-Monetize-Armband-Smoked",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Star,
-                    Name = PowerUps.Star.ToString(),
+                    Name = nameof(PowerUps.Star),
                     Directed = false,
                 }
             },
             new CtfFlag
             {
-                Token = "#XTF37CVY50TBZGKQVNRT",
+                //TOBE Hidden
+                Token = "#Switch-Eraser-Gently-Composure-Creature",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Gem,
-                    Name = PowerUps.Gem.ToString(),
+                    Name = nameof(PowerUps.Gem),
                     Directed = false,
                 }
             },
             new CtfFlag
             {
-                Token = "#V8VDVG7LTBD5R7SSW4RR",
+                //TOBE Hidden
+                Token = "#Camper-Busload-Edition-Dismay-Delay",
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Heart,
-                    Name = PowerUps.Heart.ToString(),
+                    Name = nameof(PowerUps.Heart),
                     Directed = false,
                 }
             },
@@ -453,8 +525,7 @@ public static class DbFiller
 
     private static List<User> GetPerformanceTestUsers(ApiDbContext dbContext, GameOptions gameOptions)
     {
-        var guildNames = Enum.GetValues<GuildName>().ToList();
-        guildNames = guildNames.Skip(1).ToList();
+        var guildNames = Enum.GetValues<GuildName>().Skip(1).ToList();
 
         int id = 1;
         List<User> testUsers = [];
