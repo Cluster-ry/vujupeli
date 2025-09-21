@@ -15,7 +15,7 @@ spec:
         {{- include "titeenipeli.frontendSelectorLabels" . | nindent 8 }}
     spec:
       containers:
-        - image: titeenipelitacr.azurecr.io/frontend:latest
+        - image: vujupeli40vacr.azurecr.io/frontend:latest
           name: frontend
           imagePullPolicy: Always
       restartPolicy: Always
@@ -110,7 +110,7 @@ spec:
               value: titeenipeli.dotnet.app
             - name: PYROSCOPE_SERVER_ADDRESS
               value: http://pyroscope.pyroscope.svc.cluster.local.:4040/
-          image: titeenipelitacr.azurecr.io/backend@sha256:45133bda76d5c60f621025655b462dffaedc991df0142d7ebd1fd2b7f006357f
+          image: vujupeli40vacr.azurecr.io/backend:latest
           name: backend
           volumeMounts:
             - name: certs
@@ -178,7 +178,7 @@ spec:
                 secretKeyRef:
                   name: {{ include "titeenipeli.name" . }}-secret
                   key: tg-token
-          image: titeenipelitacr.azurecr.io/bot@sha256:c367a5a085b18a7512966e7cecce85b907d4af84b00f08a41f12198d7a93be4a
+          image: vujupeli40vacr.azurecr.io/bot:latest
           command: ['sh', '-c', 'update-ca-certificates && dotnet Titeenipeli.Bot.dll']
           volumeMounts:
             - name: ca-cert-volume

@@ -6,3 +6,5 @@ config:
     secure: v1:T/uoNfgUHr5bJtWI:Oy9jyO8hT81T/KwsvN3uJA1Wk7Ijw7AyqPR3WLmQH+25s8wgnPKj
   titeenipelikube:tgToken:
     secure: v1:TQdn9lGCUWRo68gX:CDJYaiVR+pkCHTr/j4uZDf+Zn0I9l4+b/zcO9Ll5+TlRSxVAgSk8bf7AoAmf4dpXhBQOhm1lWuktrH/mAco=
+  titeenipelikube:prodTgToken:
+    secure: v1:q35d8paUkA+h3gRf:q8IOi1pT6Vjno52XAPpt+LruK18EO8YU5tDi0trt0cFMRVNr2ZHQ26oEiyyC1PXo728F7E5oXt7BdH9wZGo=

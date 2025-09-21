@@ -21,7 +21,7 @@ spec:
     match: Host(`{{ .Values.gameUrl }}`)
     middlewares:
     - name: ratelimit-player
-    - name: ipwhitelist
+    #- name: ipwhitelist
     services:
     - name: {{ include "titeenipeli.frontendName" . }}
       port: 80
@@ -41,7 +41,7 @@ spec:
     match: Host(`{{ .Values.gameUrl }}`) && PathPrefix(`/api`)
     middlewares:
     - name: ratelimit-player
-    - name: ipwhitelist
+    #- name: ipwhitelist
     services:
     - name: {{ include "titeenipeli.backendName" . }}
       port: 8443
