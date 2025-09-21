@@ -120,7 +120,7 @@ public class CtfController : ControllerBase
         string[] messages =
         [
             "You nailed it like a last-minute assignment!",
-            "Flag captured! Time to celebrate with ramen and Netflix.",
+            "Time to celebrate with ramen and Netflix.",
             "Great job! You deserve a break... or maybe just a coffee.",
             "You did it! Now go binge-watch your favorite series.",
             "Victory! Just like acing that surprise quiz.",
@@ -132,9 +132,9 @@ public class CtfController : ControllerBase
             "The cake is a lie, but not this ctf flag!",
             "You did it! You finally got a ctf token right! Hooray! #WeAreProudOfYou",
             "You know there is no prize for this, right? Just bragging rights.",
-            "You know that there other stuff to do at titeens'? Like, you know, the game?",
+            "You know that there other stuff to do at Vujuweek'? Like, you know, socialize?",
             "You know that you can't actually eat the flag, right?",
-            "Titeens' is not responsible for any injuries sustained during the capture of this flag."
+            "Cluster is not responsible for any injuries sustained during the capture of this flag."
         ];
         return Random.Shared.GetItems(messages, 1)[0];
     }
