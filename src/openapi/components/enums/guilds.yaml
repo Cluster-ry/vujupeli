@@ -1,30 +1,30 @@
 codeGen: namedEnum
 type: string
 oneOf:
-  - const: First
-    title: First
+  - const: Fux
+    title: Fux
     description: First year students aka freshers
 
-  - const: Second
-    title: First
+  - const: Trainee
+    title: Trainee
     description: Second year students
 
-  - const: Third
-    title: Third
+  - const: Junior
+    title: Junior
     description: Third year students
 
-  - const: Fourth
-    title: Foruth
+  - const: Mid
+    title: Mid
     description: Fourth year students
 
-  - const: Fifth
-    title: Fifth
+  - const: Senior
+    title: Senior
     description: Fifth year students
 
-  - const: Nth
-    title: Nth
+  - const: Overtime
+    title: Overtime
     description: Legacy students still studying
 
-  - const: Alumni
-    title: Alumni
+  - const: Retirement
+    title: Retirement
     description: Moved on
