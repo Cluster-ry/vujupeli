@@ -1,12 +1,12 @@
 # Note: you need to be logged in via az login before using this script
-$rgName="pulumi_infra"
+$rgName="pulumi_infra_vujupeli"
 $location="swedencentral"
 $key='infra'
 $key2='kube'
 $key3='essentials'
-$storageAccountName='titeenipelifoundation' # change this to unique 3-23 lower character string
+$storageAccountName='vuju40pelifoundation' # change this to unique 3-23 lower character string
 $githubOrg='Cluster-ry'
-$githubRepo='titeenipeli_25'
+$githubRepo='vujupeli'
 
 # Create resource group where bicep resources are going to be deployed
 Write-Host "Creating/Updating resource group $rgName..."

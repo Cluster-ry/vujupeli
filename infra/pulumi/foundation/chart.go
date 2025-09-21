@@ -14,7 +14,7 @@ func installCSI(ctx *pulumi.Context, k8sProvider *kubernetes.Provider) error {
 	_, err := helm.NewRelease(ctx, "csi-secrets-store-provider-azure", &helm.ReleaseArgs{
 		Chart:           pulumi.String("csi-secrets-store-provider-azure"),
 		Name:            pulumi.String("csi-secrets-store-provider-azure"),
-		Version:         pulumi.String("1.6.0"),
+		Version:         pulumi.String("1.7.1"),
 		Namespace:       pulumi.String("kube-system"),
 		CreateNamespace: pulumi.Bool(true),
 		RepositoryOpts: helm.RepositoryOptsArgs{
@@ -36,7 +36,7 @@ func installCertManager(ctx *pulumi.Context, k8sProvider *kubernetes.Provider) e
 	_, err := helm.NewRelease(ctx, "cert-manager", &helm.ReleaseArgs{
 		Chart:           pulumi.String("cert-manager"),
 		Name:            pulumi.String("cert-manager"),
-		Version:         pulumi.String("v1.17.1"),
+		Version:         pulumi.String("v1.18.2"),
 		Namespace:       pulumi.String("cert-manager"),
 		CreateNamespace: pulumi.Bool(true),
 		RepositoryOpts: helm.RepositoryOptsArgs{
@@ -84,7 +84,7 @@ func installMonitoring(ctx *pulumi.Context, k8sProvider *kubernetes.Provider) er
 	_, err = helm.NewRelease(ctx, "kube-prometheus-stack", &helm.ReleaseArgs{
 		Chart:     pulumi.String("kube-prometheus-stack"),
 		Name:      pulumi.String("kube-prometheus-stack"),
-		Version:   pulumi.String("69.2.4"),
+		Version:   pulumi.String("77.10.0"),
 		Namespace: pulumi.String("monitoring"),
 		RepositoryOpts: helm.RepositoryOptsArgs{
 			Repo: pulumi.String("https://prometheus-community.github.io/helm-charts"),
@@ -100,7 +100,7 @@ func installMonitoring(ctx *pulumi.Context, k8sProvider *kubernetes.Provider) er
 	_, err = helm.NewRelease(ctx, "promtail", &helm.ReleaseArgs{
 		Chart:     pulumi.String("promtail"),
 		Name:      pulumi.String("promtail"),
-		Version:   pulumi.String("6.16.6"),
+		Version:   pulumi.String("6.17.0"),
 		Namespace: pulumi.String("monitoring"),
 		RepositoryOpts: helm.RepositoryOptsArgs{
 			Repo: pulumi.String("https://grafana.github.io/helm-charts"),
@@ -137,7 +137,7 @@ func installMonitoring(ctx *pulumi.Context, k8sProvider *kubernetes.Provider) er
 	_, err = helm.NewRelease(ctx, "reflector", &helm.ReleaseArgs{
 		Chart:     pulumi.String("reflector"),
 		Name:      pulumi.String("reflector"),
-		Version:   pulumi.String("7.1.288"),
+		Version:   pulumi.String("9.1.31"),
 		Namespace: pulumi.String("kube-system"),
 		RepositoryOpts: helm.RepositoryOptsArgs{
 			Repo: pulumi.String("https://emberstack.github.io/helm-charts"),
@@ -150,7 +150,7 @@ func installMonitoring(ctx *pulumi.Context, k8sProvider *kubernetes.Provider) er
 	otel, err := helm.NewRelease(ctx, "opentelemetry-collector", &helm.ReleaseArgs{
 		Chart:     pulumi.String("opentelemetry-collector"),
 		Name:      pulumi.String("opentelemetry-collector"),
-		Version:   pulumi.String("0.116.0"),
+		Version:   pulumi.String("0.134.0"),
 		Namespace: pulumi.String("monitoring"),
 		RepositoryOpts: helm.RepositoryOptsArgs{
 			Repo: pulumi.String("https://open-telemetry.github.io/opentelemetry-helm-charts"),

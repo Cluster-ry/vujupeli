@@ -110,7 +110,7 @@ func buildCluster(ctx *pulumi.Context, cfg Config, entra EntraInfo) (*ClusterInf
 			ServiceMeshProfile: cs.ServiceMeshProfileArgs{
 				Istio: cs.IstioServiceMeshArgs{
 					Revisions: pulumi.StringArray{
-						pulumi.String("asm-1-23"),
+						pulumi.String("asm-1-25"),
 					},
 				},
 				Mode: pulumi.String("Istio"),

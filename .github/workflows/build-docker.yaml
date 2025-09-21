@@ -12,7 +12,7 @@ on:
       - main
 
 env:
-  acr_name: titeenipelitacr.azurecr.io
+  acr_name: vujupeli40vacr.azurecr.io
 
 jobs:
   docker:
