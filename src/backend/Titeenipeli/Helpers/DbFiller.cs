@@ -183,7 +183,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Binary,
-                    Name = PowerUps.Binary.ToString(),
+                    Name = nameof(PowerUps.Binary),
                     Directed = true,
                 }
             },
@@ -193,7 +193,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Binary,
-                    Name = PowerUps.Binary.ToString(),
+                    Name = nameof(PowerUps.Binary),
                     Directed = true,
                 }
             },
@@ -203,7 +203,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Ruusu,
-                    Name = PowerUps.Ruusu.ToString(),
+                    Name = nameof(PowerUps.Ruusu),
                     Directed = false,
                 }
             },
@@ -213,7 +213,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Siika,
-                    Name = PowerUps.Siika.ToString(),
+                    Name = nameof(PowerUps.Siika),
                     Directed = true,
                 }
             },
@@ -223,7 +223,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Heart,
-                    Name = PowerUps.Heart.ToString(),
+                    Name = nameof(PowerUps.Heart),
                     Directed = false,
                 }
             },
@@ -234,7 +234,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Dino,
-                    Name = PowerUps.Dino.ToString(),
+                    Name = nameof(PowerUps.Dino),
                     Directed = false,
                 }
             },
@@ -244,7 +244,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Bottle,
-                    Name = PowerUps.Bottle.ToString(),
+                    Name = nameof(PowerUps.Bottle),
                     Directed = true,
                 }
             },
@@ -254,7 +254,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.SpaceInvader,
-                    Name = PowerUps.SpaceInvader.ToString(),
+                    Name = nameof(PowerUps.SpaceInvader),
                     Directed = false,
                 }
             },
@@ -264,7 +264,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.SpaceInvader,
-                    Name = PowerUps.SpaceInvader.ToString(),
+                    Name = nameof(PowerUps.SpaceInvader),
                     Directed = false,
                 }
             },
@@ -276,7 +276,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.IsoL,
-                    Name = PowerUps.IsoL.ToString(),
+                    Name = nameof(PowerUps.IsoL),
                     Directed = true,
                 }
             },
@@ -286,7 +286,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Bottle,
-                    Name = PowerUps.Bottle.ToString(),
+                    Name = nameof(PowerUps.Bottle),
                     Directed = false,
                 }
             },
@@ -296,7 +296,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Gem,
-                    Name = PowerUps.Gem.ToString(),
+                    Name = nameof(PowerUps.Gem),
                     Directed = false,
                 }
             },
@@ -307,7 +307,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Star,
-                    Name = PowerUps.Star.ToString(),
+                    Name = nameof(PowerUps.Star),
                     Directed = true,
                 }
             },
@@ -317,7 +317,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Heart,
-                    Name = PowerUps.Heart.ToString(),
+                    Name = nameof(PowerUps.Heart),
                     Directed = false,
                 }
             },
@@ -327,7 +327,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Siika,
-                    Name = PowerUps.Siika.ToString(),
+                    Name = nameof(PowerUps.Siika),
                     Directed = true,
                 }
             },
@@ -339,7 +339,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Bottle,
-                    Name = PowerUps.Bottle.ToString(),
+                    Name = nameof(PowerUps.Bottle),
                     Directed = true,
                 }
             },
@@ -349,7 +349,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Dino,
-                    Name = PowerUps.Dino.ToString(),
+                    Name = nameof(PowerUps.Dino),
                     Directed = false,
                 }
             },
@@ -359,7 +359,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Gem,
-                    Name = PowerUps.Gem.ToString(),
+                    Name = nameof(PowerUps.Gem),
                     Directed = false,
                 }
             },
@@ -371,7 +371,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.SpaceInvader,
-                    Name = PowerUps.SpaceInvader.ToString(),
+                    Name = nameof(PowerUps.SpaceInvader),
                     Directed = false,
                 }
             },
@@ -381,7 +381,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Binary,
-                    Name = PowerUps.Binary.ToString(),
+                    Name = nameof(PowerUps.Binary),
                     Directed = false,
                 }
             },
@@ -391,7 +391,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Binary,
-                    Name = PowerUps.Binary.ToString(),
+                    Name = nameof(PowerUps.Binary),
                     Directed = true,
                 }
             },
@@ -404,7 +404,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Titeenikirves,
-                    Name = PowerUps.Titeenikirves.ToString(),
+                    Name = nameof(PowerUps.Titeenikirves),
                     Directed = true,
                 }
             },
@@ -414,7 +414,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.MFiles,
-                    Name = PowerUps.MFiles.ToString(),
+                    Name = nameof(PowerUps.MFiles),
                     Directed = false,
                 }
             },
@@ -424,7 +424,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Star,
-                    Name = PowerUps.Star.ToString(),
+                    Name = nameof(PowerUps.Star),
                     Directed = false,
                 }
             },
@@ -434,7 +434,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Gem,
-                    Name = PowerUps.Gem.ToString(),
+                    Name = nameof(PowerUps.Gem),
                     Directed = false,
                 }
             },
@@ -444,7 +444,7 @@ public static class DbFiller
                 Powerup = new PowerUp
                 {
                     PowerId = (int)PowerUps.Heart,
-                    Name = PowerUps.Heart.ToString(),
+                    Name = nameof(PowerUps.Heart),
                     Directed = false,
                 }
             },
