@@ -24,7 +24,7 @@ public class SpawnGeneratorTest
 
         for (int i = 0; i < 1000; i++)
         {
-            var result = spawnGenerator.GetSpawnPoint(GuildName.Tietokilta);
+            var result = spawnGenerator.GetSpawnPoint(GuildName.Trainee);
 
             result.X.Should().Match(x => (x >= 5 && x <= 15) || (x <= -5 && x >= -15));
             result.Y.Should().BeInRange(-5, 5);

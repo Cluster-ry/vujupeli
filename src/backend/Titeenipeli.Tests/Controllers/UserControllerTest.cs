@@ -42,7 +42,7 @@ public class UserControllerTest
 
         var existingUser = new User
         {
-            Guild = new Guild { Name = GuildName.Tietokilta },
+            Guild = new Guild { Name = GuildName.Overtime },
             Code = "",
 
             SpawnX = 0,

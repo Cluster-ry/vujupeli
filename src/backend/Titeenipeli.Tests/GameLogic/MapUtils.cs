@@ -12,13 +12,13 @@ public static class MapUtils
 {
     private static readonly Dictionary<GuildName, int> ColourMappings = new()
     {
-        { GuildName.Cluster, 31 },
-        { GuildName.Tietokilta, 30 },
-        { GuildName.Algo, 32 },
-        { GuildName.OulunTietoteekkarit, 33 },
-        { GuildName.TietoTeekkarikilta, 35 },
-        { GuildName.Digit, 36 },
-        { GuildName.Date, 37 }
+        { GuildName.Fux, 31 },
+        { GuildName.Trainee, 30 },
+        { GuildName.Junior, 32 },
+        { GuildName.Senior, 33 },
+        { GuildName.Overtime, 35 },
+        { GuildName.Mid, 36 },
+        { GuildName.Retirement, 37 }
     };
 
     public static PixelWithType[,] BuildMapFromOwnerMatrix(GuildPixel[,] owners)
@@ -97,7 +97,7 @@ public static class MapUtils
             return null;
         }
 
-        var guild = new Guild { Name = (GuildName)guildName, ActiveCtfFlags = [] };
+        var guild = new Guild { Name = (GuildName)guildName };
 
         return new User
         {

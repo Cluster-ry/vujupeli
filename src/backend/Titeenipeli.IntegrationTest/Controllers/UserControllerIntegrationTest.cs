@@ -52,7 +52,7 @@ public class UserControllerIntegrationTest : BaseFixture
 
         userRepositoryService.Add(new User
         {
-            Guild = new Guild { Name = GuildName.Tietokilta },
+            Guild = new Guild { Name = GuildName.Overtime },
             Code = "",
 
             SpawnX = 0,

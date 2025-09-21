@@ -95,7 +95,7 @@ public class CtfControllerIntegrationTest : BaseFixture
     {
         return new Guild
         {
-            Name = GuildName.Cluster,
+            Name = GuildName.Fux,
         };
     }
 
