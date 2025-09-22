@@ -15,7 +15,7 @@ export async function postCtf(postCtfInput: PostCtfInput): Promise<AxiosResponse
         if (isAxiosError(error)) {
             const errorString = `${error.response?.data?.title ?? "Uh oh, I wasn't ready for that :E"}. ${error.response?.data?.description ?? "That's a weird error. Call mommy for help :("}`;
             return { msg: errorString };
-        };
+        }
         return { msg: "Request unsuccessful." };
     }
 }

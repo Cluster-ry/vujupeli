@@ -32,4 +32,4 @@ const pixelBaseColor = (pixel?: Pixel | null): IHslaColour => {
         return mapBorderColor;
     }
     return guildColorMapping[pixel?.guild ?? Guild.Nobody] ?? guildColorMapping[Guild.Nobody];
-}
+};

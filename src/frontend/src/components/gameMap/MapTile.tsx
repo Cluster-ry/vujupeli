@@ -13,7 +13,7 @@ const getTexture = ({ backgroundGraphic }: MapTileProps) => {
     } else {
         return blackTexture;
     }
-}
+};
 
 const handleEvent = (event: FederatedPointerEvent, { onClickRef, highlight, moving, x, y }: MapTileProps) => {
     if ((event.pointerType === "mouse" && event.button !== 0) || moving.current) {
@@ -52,7 +52,7 @@ const MapTile = PixiComponent("MapTile", {
             instance.removeAllListeners("pointertap");
             instance.on("pointertap", (event) => handleEvent(event, newProps));
         }
-    }
+    },
 });
 
 export default MapTile;

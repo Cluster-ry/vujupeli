@@ -17,8 +17,13 @@ export const usePowerUpStore = create<PowerUpStore>((set) => ({
     setPowerUp: (value: number | null, keyAsId: string | null) => {
         set((state) => {
             const cancel = value === state.powerUp;
-            return { ...state, powerUp: cancel ? null : value, target: cancel ? null : state.target, uiPowerUpId: cancel ? null : keyAsId };
-        })
+            return {
+                ...state,
+                powerUp: cancel ? null : value,
+                target: cancel ? null : state.target,
+                uiPowerUpId: cancel ? null : keyAsId,
+            };
+        });
     },
     setTarget: (value: Coordinate) => {
         set((state) => {

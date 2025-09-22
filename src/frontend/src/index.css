@@ -61,9 +61,9 @@ button:focus-visible {
 }
 
 .low-res {
-  -ms-interpolation-mode: nearest-neighbor;
-  image-rendering: crisp-edges;
-  image-rendering: pixelated;
+    -ms-interpolation-mode: nearest-neighbor;
+    image-rendering: crisp-edges;
+    image-rendering: pixelated;
 }
 
 .hide {

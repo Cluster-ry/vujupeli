@@ -10,5 +10,5 @@ export const imageAssets = {
     dinoPowerup: () => import("./powerup-dino.png"),
     gemPowerup: () => import("./powerup-diamond.png"),
     heartPowerup: () => import("./powerup-heart.png"),
-    spaceInvaderPowerup: () => import("./powerup-invader.png")
+    spaceInvaderPowerup: () => import("./powerup-invader.png"),
 };

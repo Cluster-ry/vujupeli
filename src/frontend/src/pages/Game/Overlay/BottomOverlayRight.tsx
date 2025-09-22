@@ -4,7 +4,7 @@ import "./overlay.css";
 import { useCallback } from "react";
 
 const BottomOverlayRight = () => {
-    const setHelpModalOpenState = useHelpModalStore(state => state.setHelpModalOpenState);
+    const setHelpModalOpenState = useHelpModalStore((state) => state.setHelpModalOpenState);
     const openHelpModal = useCallback(() => {
         setHelpModalOpenState(true);
     }, [setHelpModalOpenState]);

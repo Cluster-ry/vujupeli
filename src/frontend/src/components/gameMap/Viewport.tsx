@@ -25,8 +25,8 @@ const computeDimensions = (boundingBox: ViewportBoundingBox, screenWidth: number
 
     const boundaryWidth = Math.max(worldWidth + padding, screenWidth);
     const boundaryHeight = Math.max(worldHeight + padding, screenHeight);
-    const boundaryX = worldMinX - (boundaryWidth > screenWidth ? (padding / 2) : (screenWidth - worldWidth) / 2);
-    const boundaryY = worldMinY - (boundaryHeight > screenHeight ? (padding / 2) : (screenHeight - worldHeight) / 2);
+    const boundaryX = worldMinX - (boundaryWidth > screenWidth ? padding / 2 : (screenWidth - worldWidth) / 2);
+    const boundaryY = worldMinY - (boundaryHeight > screenHeight ? padding / 2 : (screenHeight - worldHeight) / 2);
 
     return { worldWidth, worldHeight, boundaryWidth, boundaryHeight, worldMinX, worldMinY, boundaryX, boundaryY };
 };
@@ -34,14 +34,18 @@ const computeDimensions = (boundingBox: ViewportBoundingBox, screenWidth: number
 const setBounceRectangle = (width: number, height: number, startX: number, startY: number) => {
     bounceRectangle.width = width;
     bounceRectangle.height = height;
-    bounceRectangle.x = startX - (width / 2);
-    bounceRectangle.y = startY - (height / 2);
+    bounceRectangle.x = startX - width / 2;
+    bounceRectangle.y = startY - height / 2;
     return bounceRectangle;
 };
 
 const PixiComponentViewport = PixiComponent("Viewport", {
     create: (props: PixiComponentViewportProps) => {
-        const { boundaryWidth, boundaryHeight, boundaryX, boundaryY } = computeDimensions(props.boundingBox, props.width, props.height);
+        const { boundaryWidth, boundaryHeight, boundaryX, boundaryY } = computeDimensions(
+            props.boundingBox,
+            props.width,
+            props.height,
+        );
         const viewport = new PixiViewport({
             screenWidth: props.width,
             screenHeight: props.height,
@@ -50,8 +54,8 @@ const PixiComponentViewport = PixiComponent("Viewport", {
             events: props.app.renderer.events,
         });
         const bounceRectangle = setBounceRectangle(boundaryWidth, boundaryHeight, boundaryX, boundaryY);
-        const centerX = boundaryX + (boundaryWidth / 2);
-        const centerY = boundaryY + (boundaryHeight / 2);
+        const centerX = boundaryX + boundaryWidth / 2;
+        const centerY = boundaryY + boundaryHeight / 2;
 
         viewport
             .drag({
@@ -72,7 +76,7 @@ const PixiComponentViewport = PixiComponent("Viewport", {
                 minScale: 0.3,
                 maxScale: 15,
             })
-            .moveCenter(centerX, centerY)
+            .moveCenter(centerX, centerY);
         viewport.options.disableOnContextMenu = true;
         viewport.options.stopPropagation = true;
 
@@ -87,7 +91,11 @@ const PixiComponentViewport = PixiComponent("Viewport", {
     },
 
     applyProps(viewport: PixiViewport, _oldProps: PixiComponentViewportProps, newProps: PixiComponentViewportProps) {
-        const { boundaryX, boundaryY, boundaryWidth, boundaryHeight } = computeDimensions(newProps.boundingBox, newProps.width, newProps.height);
+        const { boundaryX, boundaryY, boundaryWidth, boundaryHeight } = computeDimensions(
+            newProps.boundingBox,
+            newProps.width,
+            newProps.height,
+        );
         setBounceRectangle(boundaryWidth, boundaryHeight, boundaryX, boundaryY);
         viewport.screenWidth = newProps.width;
         viewport.screenHeight = newProps.height;

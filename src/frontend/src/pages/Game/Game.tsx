@@ -12,8 +12,8 @@ type GameProps = {
 };
 
 const Game = ({ slot }: GameProps) => {
-    const helpModalOpen = useHelpModalStore(state => state.helpModalOpen);
-    const instructionsOn = useInstructionsStore(state => state.instructionsOn);
+    const helpModalOpen = useHelpModalStore((state) => state.helpModalOpen);
+    const instructionsOn = useInstructionsStore((state) => state.instructionsOn);
     return (
         <div className="game-container">
             <div className="slot-container">{slot}</div>

@@ -132,7 +132,7 @@ export const useMapUpdating = (
     );
 
     const computeBoundingBox = useCallback((pixels: Map<string, Pixel>) => {
-        return getBoundaries(Array.from(pixels.keys()).map(x => JSON.parse(x)));
+        return getBoundaries(Array.from(pixels.keys()).map((x) => JSON.parse(x)));
     }, []);
 
     const onIncrementalUpdate = useCallback(

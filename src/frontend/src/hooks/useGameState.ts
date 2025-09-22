@@ -12,7 +12,7 @@ const stateQueryKey = "gameState";
 
 export const useGameState = () => {
     const queryClient = useQueryClient();
-    const triggerNotification = useNotificationStore(state => state.triggerNotification);
+    const triggerNotification = useNotificationStore((state) => state.triggerNotification);
     const grpcClient = useRef<GrpcClients>(GrpcClients.getGrpcClients());
 
     const setPixelBucket = useGameStateStore((state) => state.setPixelBucket);
@@ -51,11 +51,10 @@ export const useGameState = () => {
                 }));
                 setPowerUps(powerups);
             }
-      
-            if(update.notification !== undefined){
-                triggerNotification(update.notification.message, "neutral")
+
+            if (update.notification !== undefined) {
+                triggerNotification(update.notification.message, "neutral");
             }
-            
         },
         [setPixelBucket, setScores, setPowerUps, triggerNotification],
     );

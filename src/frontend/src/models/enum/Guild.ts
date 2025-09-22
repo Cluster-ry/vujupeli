@@ -14,7 +14,7 @@ export const shortGuildName = (guild: Guild) => {
         case Guild.Fux:
             return Guild[guild];
         case Guild.Trainee:
-            return Guild[guild]
+            return Guild[guild];
         case Guild.Junior:
             return Guild[guild];
         case Guild.Mid:

@@ -97,14 +97,14 @@
 }
 
 .bottom-overlay__imgwrapper {
-  pointer-events: all;
-  z-index: 10;
-  display: flex;
-  justify-content: center;
+    pointer-events: all;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
 }
 
 .bottom-overlay__imgwrapper:hover {
-  cursor: pointer;
+    cursor: pointer;
 }
 
 .bottom-overlay__left {

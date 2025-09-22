@@ -49,17 +49,18 @@ export const useNewMapStore = create<NewMapStore>((set) => ({
         set({ map });
     },
     pixelsBoundingBox: { min: { x: 0, y: 0 }, max: { x: 0, y: 0 } },
-    setPixelsBoundingBox: (props: { min: Coordinate; max: Coordinate }) =>{
-        set(() => ({ pixelsBoundingBox: props }))},
+    setPixelsBoundingBox: (props: { min: Coordinate; max: Coordinate }) => {
+        set(() => ({ pixelsBoundingBox: props }));
+    },
     updatePixelsBoundingBox: (bounds: Coordinate[]) => {
-        set(state => {
+        set((state) => {
             const { min, max } = state.pixelsBoundingBox;
             const result = getBoundaries(bounds, { minX: min.x, minY: min.y, maxX: max.x, maxY: max.y });
             return {
-                pixelsBoundingBox: result
+                pixelsBoundingBox: result,
             };
-        })
-    }
+        });
+    },
 }));
 
 const backgroundGraphics: Map<string, Uint8Array | undefined> = new Map();

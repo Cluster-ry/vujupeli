@@ -13,8 +13,8 @@ export interface IHslaColour {
     getColourWithModifiers: (pixel?: Pixel | null, user?: User | null) => IHslaColour;
 }
 
-export class HslaColour implements IHslaColour { 
-    constructor(hue: number, saturation: number, lightness: number, alpha: number = 0.5){
+export class HslaColour implements IHslaColour {
+    constructor(hue: number, saturation: number, lightness: number, alpha: number = 0.5) {
         this.hue = hue;
         this.saturation = saturation;
         this.lightness = lightness;
@@ -28,17 +28,16 @@ export class HslaColour implements IHslaColour {
         if (pixel == null && user == null) return this;
         const result: HslaColour = new HslaColour(this.hue, this.saturation, this.lightness, this.alpha);
         return result.saturatePixelOwner(pixel, user).lightenSpawn(pixel);
-
-    };
-    saturatePixelOwner(pixel: Pixel | null, user: User | null){
+    }
+    saturatePixelOwner(pixel: Pixel | null, user: User | null) {
         if (pixel?.owner === user?.id && pixel?.guild === user?.guild) {
             this.saturation = this.saturation - saturationChange;
         }
         return this;
     }
-    lightenSpawn(pixel: Pixel | null){
+    lightenSpawn(pixel: Pixel | null) {
         if (pixel?.type === PixelType.Spawn) {
-            this.lightness -= lightnessChange;;
+            this.lightness -= lightnessChange;
         }
         return this;
     }

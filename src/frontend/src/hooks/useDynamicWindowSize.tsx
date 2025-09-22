@@ -6,13 +6,13 @@ export const useDynamicWindowSize = () => {
     const handleWindowResize = useCallback(() => {
         setWindowSize({ width: window.innerWidth, height: window.innerHeight });
     }, [setWindowSize]);
-    
+
     useEffect(() => {
-        window.addEventListener('resize', handleWindowResize);
+        window.addEventListener("resize", handleWindowResize);
         return () => {
-            window.removeEventListener('resize', handleWindowResize);
+            window.removeEventListener("resize", handleWindowResize);
         };
     }, [handleWindowResize]);
-    
+
     return windowSize;
 };

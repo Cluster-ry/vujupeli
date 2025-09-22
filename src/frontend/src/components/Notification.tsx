@@ -5,13 +5,13 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 enum Animation {
     MoveIn = "move-in",
     MoveOut = "move-out",
-    None = ""
+    None = "",
 }
 
 const Notification = () => {
-    const triggerNotification = useNotificationStore(state => state.triggerNotification);
-    const text = useNotificationStore(state => state.text);
-    const type = useNotificationStore(state => state.type);
+    const triggerNotification = useNotificationStore((state) => state.triggerNotification);
+    const text = useNotificationStore((state) => state.text);
+    const type = useNotificationStore((state) => state.type);
     const [animation, setAnimation] = useState<Animation>(Animation.None);
     const [notification, setNotification] = useState({ text: "", type: "" });
 
@@ -20,7 +20,7 @@ const Notification = () => {
     }, [notification.type, animation]);
 
     const onAnimationEnd = useCallback(() => {
-        setAnimation(prev => {
+        setAnimation((prev) => {
             if (prev === Animation.MoveOut) setNotification({ text: "", type: "" });
             return Animation.None;
         });
@@ -37,11 +37,15 @@ const Notification = () => {
     }, [setAnimation, setNotification, text, type]);
 
     const onClick = useCallback(() => {
-            triggerNotification("", "");
+        triggerNotification("", "");
     }, [triggerNotification]);
 
     if (notification.text.length > 0) {
-        return <div className={className} onAnimationEnd={onAnimationEnd} onClick={onClick}>{notification.text}</div>;
+        return (
+            <div className={className} onAnimationEnd={onAnimationEnd} onClick={onClick}>
+                {notification.text}
+            </div>
+        );
     }
 };
 

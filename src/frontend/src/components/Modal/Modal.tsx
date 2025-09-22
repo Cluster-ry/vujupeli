@@ -27,7 +27,12 @@ export const Modal: FC<ModalProps> = ({ title, children, onClose }) => {
 
     return (
         <div className="modal" onClick={onCloseClick}>
-            <div ref={modalRef} onAnimationEnd={onAnimationEnd} className="modal-content opening" onClick={stopEventPropagation}>
+            <div
+                ref={modalRef}
+                onAnimationEnd={onAnimationEnd}
+                className="modal-content opening"
+                onClick={stopEventPropagation}
+            >
                 <div className="modal-header">
                     <button className="close" onClick={onCloseClick}>
                         &times;

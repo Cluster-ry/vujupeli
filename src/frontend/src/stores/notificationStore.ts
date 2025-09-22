@@ -31,13 +31,13 @@ export const useNotificationStore = create<NotificationStore>()((set) => ({
         set((state: NotificationStore) => {
             if (state.timeoutId !== null) {
                 clearTimeout(state.timeoutId);
-            };
+            }
             const timeoutId = setTimeout(() => {
                 set((state: NotificationStore) => ({
                     ...state,
                     type: "",
                     text: "",
-                    timeoutId: null
+                    timeoutId: null,
                 }));
             }, 10000);
             return {
@@ -45,7 +45,7 @@ export const useNotificationStore = create<NotificationStore>()((set) => ({
                 text: newText,
                 type: newType,
                 timeoutId,
-            }
+            };
         });
     },
 }));

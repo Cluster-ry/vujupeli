@@ -13,9 +13,9 @@ import GraphicsSwitch from "../GraphicsSwitch/GraphicsSwitch.tsx";
 
 const HelpModal = () => {
     const [token, setToken] = useState("");
-    const setHelpModalOpenState = useHelpModalStore(state => state.setHelpModalOpenState);
-    const triggerNotification = useNotificationStore(state => state.triggerNotification);
-    const setInstructionsOn = useInstructionsStore(state => state.setInstructionsOn);
+    const setHelpModalOpenState = useHelpModalStore((state) => state.setHelpModalOpenState);
+    const triggerNotification = useNotificationStore((state) => state.triggerNotification);
+    const setInstructionsOn = useInstructionsStore((state) => state.setInstructionsOn);
 
     const CTF_DISCLAIMER: string = "Activate CTF";
     const NOTIFICATION_FAIL: string = "CTF activation failed.";
@@ -29,9 +29,12 @@ const HelpModal = () => {
         setRandomInterval(() => console.log("#ARE_YOU_SURE?"), 120e3, 300e3);
     }, [setRandomInterval]);
 
-    const handleTokenChange = useCallback((event: React.ChangeEvent<HTMLInputElement>) => {
-        setToken(event.target.value);
-    }, [setToken]);
+    const handleTokenChange = useCallback(
+        (event: React.ChangeEvent<HTMLInputElement>) => {
+            setToken(event.target.value);
+        },
+        [setToken],
+    );
 
     const handleSubmit = useCallback(async () => {
         const ctfToken: PostCtfInput = {

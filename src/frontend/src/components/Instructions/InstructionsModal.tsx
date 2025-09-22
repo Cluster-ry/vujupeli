@@ -11,23 +11,26 @@ const instructionsData: Instructions[] = [
     {
         header: "May the best year win!",
         instructions: [
-            {text: "Help your year win by clicking and conquering adjacent pixels", img: instructions1},
-            {text: "Conquer swathes of land by encircling areas", img: instructions2},
-            {text: "Devastate your rivals by severing their pixels from their spawn points"},
-            {text: "Keep an eye on your bucket points! Your guild needs momentum!"},
-            {text: "Ticking scores are calculated based on conquered pixels"},
+            { text: "Help your year win by clicking and conquering adjacent pixels", img: instructions1 },
+            { text: "Conquer swathes of land by encircling areas", img: instructions2 },
+            { text: "Devastate your rivals by severing their pixels from their spawn points" },
+            { text: "Keep an eye on your bucket points! Your guild needs momentum!" },
+            { text: "Ticking scores are calculated based on conquered pixels" },
         ],
     },
     {
         header: "Power-ups",
-        instructions: [{text: "Manipulate destiny with game-changing special effects!"}, {text: "Receive power-ups via CTF tokens."}],
+        instructions: [
+            { text: "Manipulate destiny with game-changing special effects!" },
+            { text: "Receive power-ups via CTF tokens." },
+        ],
     },
 ];
 
 const InstructionsModal: FC = () => {
-    const setInstructionsOn = useInstructionsStore(state => state.setInstructionsOn);
+    const setInstructionsOn = useInstructionsStore((state) => state.setInstructionsOn);
     const onClose = useCallback(() => {
-        setInstructionsOn(false)
+        setInstructionsOn(false);
     }, [setInstructionsOn]);
     return (
         <Modal title="Instructions" onClose={onClose}>

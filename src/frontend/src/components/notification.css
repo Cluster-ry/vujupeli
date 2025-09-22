@@ -21,8 +21,8 @@
 .error {
     background-color: rgba(221, 114, 114, 0.9);
     box-shadow:
-        0px 2px 4px rgba(45, 35, 66, 0.4) ,
-        0px 7px 13px -3px rgba(45, 35, 66, 0.3) ,
+        0px 2px 4px rgba(45, 35, 66, 0.4),
+        0px 7px 13px -3px rgba(45, 35, 66, 0.3),
         inset 0px 3px 0px 0px rgba(146, 93, 103, 1);
 }
 
@@ -65,14 +65,14 @@
     }
     100% {
         transform: translateX(200%);
-        opacity: 0.0;
+        opacity: 0;
     }
 }
 
 @keyframes move-in {
     0% {
         transform: translateX(200%);
-        opacity: 0.0;
+        opacity: 0;
     }
     65% {
         transform: translateX(-10%);
@@ -87,6 +87,6 @@
 @media (max-width: 800px) {
     .notification {
         max-width: 85vw;
-        font-size: 1rem
+        font-size: 1rem;
     }
 }

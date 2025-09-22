@@ -16,8 +16,11 @@ import { useGraphicsStore } from "../../stores/graphicsStore.ts";
 import { useDynamicWindowSize } from "../../hooks/useDynamicWindowSize.tsx";
 
 const mapOptions = {
-    background: 0x827389, resizeTo: window, antialias: false, premultipliedAlpha: false
-}
+    background: 0x827389,
+    resizeTo: window,
+    antialias: false,
+    premultipliedAlpha: false,
+};
 
 /**
  * @component GameMap
@@ -41,7 +44,7 @@ const GameMap: FC = () => {
     const user = useUser();
     const conquer = useOptimisticConquer(user, effectRef);
     const onMapClickRef = useRef<((coordinate: Coordinate, targeted: boolean) => void) | null>(null);
-    const graphicsEnabled = useGraphicsStore(state => state.graphicsEnabled);
+    const graphicsEnabled = useGraphicsStore((state) => state.graphicsEnabled);
     const windowSize = useDynamicWindowSize();
 
     const onMapClick = useCallback(
@@ -66,12 +69,15 @@ const GameMap: FC = () => {
         onMapClickRef.current = onMapClick;
     }, [onMapClick, onMapClickRef]);
 
-    const mappedBoundingBox = useMemo(() => ({
-        minY: pixelsBoundingBox.min.y,
-        minX: pixelsBoundingBox.min.x,
-        maxY: pixelsBoundingBox.max.y,
-        maxX: pixelsBoundingBox.max.x,
-    }), [pixelsBoundingBox]);
+    const mappedBoundingBox = useMemo(
+        () => ({
+            minY: pixelsBoundingBox.min.y,
+            minX: pixelsBoundingBox.min.x,
+            maxY: pixelsBoundingBox.max.y,
+            maxX: pixelsBoundingBox.max.x,
+        }),
+        [pixelsBoundingBox],
+    );
 
     const pixelElements = useMemo(() => {
         const result: JSX.Element[] = [];
