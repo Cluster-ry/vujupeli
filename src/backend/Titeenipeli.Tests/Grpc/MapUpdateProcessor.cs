@@ -51,13 +51,13 @@ public class MapUpdateProcessorTest
         Name = GuildName.Fux,
         FogOfWarDistance = FogOfWarDistance,
     };
-    
+
     private static readonly Guild OtherGuild = new()
     {
         Name = GuildName.Trainee,
         FogOfWarDistance = FogOfWarDistance
     };
-    
+
     private static readonly User CurrentUser = new()
     {
         Id = 1,

@@ -21,7 +21,7 @@ public static class DbFiller
         if (!dbContext.Guilds.Any())
         {
             List<Guild> guilds = [];
-            
+
             // Guilds but skip nobody
             var guildNames = Enum.GetValues<GuildName>().Skip(1).ToList();
 
@@ -236,7 +236,7 @@ public static class DbFiller
             new CtfFlag
             {
                 // From MapController
-                Token = "#HOW_TO_PLACE_PIXELS", 
+                Token = "#HOW_TO_PLACE_PIXELS",
                 BaserateMultiplier = 1.2f
             },
             new CtfFlag
@@ -287,13 +287,13 @@ public static class DbFiller
             {
                 // From fun meme
                 // TOBE Hidden
-                Token = "#VOIPOJATMITKAJAMIT", 
+                Token = "#VOIPOJATMITKAJAMIT",
                 FogOfWarIncrease = 1
             },
             new CtfFlag
             {
                 //TOBE Hidden
-                Token = "#Defacing-Compound-Overdress-Moving-Voucher", 
+                Token = "#Defacing-Compound-Overdress-Moving-Voucher",
                 BucketSizeIncrease = 3
             },
             new CtfFlag
@@ -332,7 +332,7 @@ public static class DbFiller
             new CtfFlag
             {
                 //TOBE Hidden
-                Token = "#Elective-Uncolored-Bootie-Expectant-Amendment", 
+                Token = "#Elective-Uncolored-Bootie-Expectant-Amendment",
                 BucketSizeIncrease = 10
             },
             new CtfFlag
@@ -371,13 +371,13 @@ public static class DbFiller
             new CtfFlag
             {
                 //TOBE Hidden
-                Token = "#Encore-Excavate-Overhang-Flaky-False", 
+                Token = "#Encore-Excavate-Overhang-Flaky-False",
                 BaserateMultiplier = 1.1f
             },
             new CtfFlag
             {
                 //TOBE Hidden
-                Token = "#Certainly-Dyslexic-Bronzing-Wispy-Exuberant", 
+                Token = "#Certainly-Dyslexic-Bronzing-Wispy-Exuberant",
                 BaserateMultiplier = 1.1f
             },
             new CtfFlag
@@ -416,13 +416,13 @@ public static class DbFiller
             new CtfFlag
             {
                 //WWW 40v vujupage
-                Token = "#Delighted-Lazily-Marsupial-Aggregate-Armhole", 
+                Token = "#Delighted-Lazily-Marsupial-Aggregate-Armhole",
                 BucketSizeIncrease = 5
             },
             new CtfFlag
             {
                 //WWW fux page
-                Token = "#Mule-Dimmer-Overfull-Amenity-Strongly", 
+                Token = "#Mule-Dimmer-Overfull-Amenity-Strongly",
                 BaserateMultiplier = 1.3f
             },
             new CtfFlag
@@ -461,7 +461,7 @@ public static class DbFiller
             new CtfFlag
             {
                 //TOBE Hidden
-                Token = "#Gibberish-Squall-Nursery-Unequal-Product", 
+                Token = "#Gibberish-Squall-Nursery-Unequal-Product",
                 BucketSizeIncrease = 5
             },
             new CtfFlag
