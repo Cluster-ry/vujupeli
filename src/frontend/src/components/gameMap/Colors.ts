@@ -16,7 +16,7 @@ const guildColorMapping: Record<Guild, HslaColour> = {
     [Guild.Trainee]: new HslaColour(75, 100, 50),
     [Guild.Junior]: new HslaColour(0, 100, 50),
     [Guild.Mid]: new HslaColour(94, 100, 50),
-    [Guild.Senior]: new HslaColour(155, 100, 50),
+    [Guild.Senior]: new HslaColour(312, 100, 50),
     [Guild.Overtime]: new HslaColour(178, 100, 50),
     [Guild.Retirement]: new HslaColour(240, 100, 50),
 };
