@@ -404,7 +404,7 @@ public static class DbFiller
             },
             new CtfFlag
             {
-                //TOBE Hidden
+                //Kickoff
                 Token = "#Cherisher-Bubbling-Ignore-Wispy-Prideful",
                 Powerup = new PowerUp
                 {
@@ -415,13 +415,13 @@ public static class DbFiller
             },
             new CtfFlag
             {
-                //TOBE Hidden
+                //WWW 40v vujupage
                 Token = "#Delighted-Lazily-Marsupial-Aggregate-Armhole", 
                 BucketSizeIncrease = 5
             },
             new CtfFlag
             {
-                //TOBE Hidden
+                //WWW fux page
                 Token = "#Mule-Dimmer-Overfull-Amenity-Strongly", 
                 BaserateMultiplier = 1.3f
             },
@@ -478,7 +478,7 @@ public static class DbFiller
             },
             new CtfFlag
             {
-                //TOBE Hidden
+                //TOBE Hidden DIBS
                 Token = "#VELHONSAUVA",
                 Powerup = new PowerUp
                 {
