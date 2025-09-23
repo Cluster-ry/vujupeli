@@ -286,7 +286,7 @@ public static class DbFiller
             new CtfFlag
             {
                 // From fun meme
-                // TOBE Hidden
+                // Telegram Jeremias
                 Token = "#VOIPOJATMITKAJAMIT", 
                 FogOfWarIncrease = 1
             },
@@ -478,7 +478,7 @@ public static class DbFiller
             },
             new CtfFlag
             {
-                //TOBE Hidden DIBS
+                // Telegram Janni
                 Token = "#VELHONSAUVA",
                 Powerup = new PowerUp
                 {
