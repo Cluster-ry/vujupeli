@@ -25,8 +25,8 @@ public static class Program
     public static async Task<int> Main(string[] args)
     {
         var configuration = new ConfigurationBuilder()
-                            .AddJsonFile("appsettings.json", false, true)
-                            .Build();
+                                .AddJsonFile("appsettings.json", false, true)
+                                .Build();
 
         VideoSettings = configuration.GetSection("Video").Get<VideoSettings>();
 
@@ -42,8 +42,8 @@ public static class Program
         {
             Console.WriteLine("Usage: ./Titeenipeli.VideoGenerator <options>");
             Console.WriteLine("Options:");
-            Console.WriteLine("  -f: <input file>");
-            Console.WriteLine("  -u: <url>");
+            Console.WriteLine("   -f: <input file>");
+            Console.WriteLine("   -u: <url>");
             return -1;
         }
 
@@ -156,8 +156,8 @@ public static class Program
             frameImage.Mutate(context => context.DrawImage(image, 1f));
 
             using (var file = File.OpenWrite(Path.Combine(
-                       Environment.CurrentDirectory,
-                       $"{FrameDirectory}/{frameCount++:0000000}.png")))
+                            Environment.CurrentDirectory,
+                            $"{FrameDirectory}/{frameCount++:0000000}.png")))
             {
                 frameImage.SaveAsPng(file);
             }
@@ -168,16 +168,20 @@ public static class Program
 
     private static void GenerateVideo()
     {
-        using (var ffmpeg = new Process())
-        {
-            ffmpeg.StartInfo.FileName = "generate-video.sh";
-            ffmpeg.StartInfo.WorkingDirectory = Environment.CurrentDirectory;
-            ffmpeg.StartInfo.Arguments = $"{VideoSettings!.FrameRate} {FrameDirectory} {VideoSettings.OutputFile}";
-            ffmpeg.StartInfo.CreateNoWindow = true;
-            ffmpeg.StartInfo.UseShellExecute = true;
+        // Choose the correct script based on the operating system
+        var scriptName = System.OperatingSystem.IsWindows() ? "generate-video.bat" : "generate-video.sh";
 
-            ffmpeg.Start();
-            ffmpeg.WaitForExit();
-        }
+        var startInfo = new ProcessStartInfo
+        {
+            FileName = scriptName,
+            WorkingDirectory = Environment.CurrentDirectory,
+            Arguments = $"{VideoSettings!.FrameRate} {FrameDirectory} {VideoSettings.OutputFile}",
+            CreateNoWindow = true,
+            // UseShellExecute is needed to run .bat or .sh scripts
+            UseShellExecute = true
+        };
+
+        using var ffmpeg = Process.Start(startInfo);
+        ffmpeg?.WaitForExit();
     }
 }

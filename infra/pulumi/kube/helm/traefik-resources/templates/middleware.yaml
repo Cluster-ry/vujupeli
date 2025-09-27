@@ -13,8 +13,8 @@ metadata:
   namespace: titeenipeli
 spec:
   rateLimit:
-    average: 15
-    burst: 20
+    average: 30
+    burst: 50
     period: 1m
     sourceCriterion:
       requestHeaderName: "cookie"
@@ -28,3 +28,4 @@ spec:
   ipWhiteList:
     sourceRange:
       - 192.168.0.1
+      - 84.248.158.172

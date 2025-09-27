@@ -92,6 +92,11 @@ grafana:
 
 mimir:
   enabled: true
+  runtimeConfig:
+    overrides:
+      anonymous:
+        ingestion_rate: 50000
+        ingestion_burst_size: 1000000
   metaMonitoring:
     dashboards:
       enabled: true
@@ -110,14 +115,15 @@ mimir:
   distributor:
     resources:
       requests:
-        cpu: "20m"
+        cpu: "100m"
   ingester:
     replicas: 2
     zoneAwareReplication:
       enabled: false
     resources:
       requests:
-        cpu: "20m"
+        cpu: "100m"
+        memory: "512Mi"
   overrides_exporter:
     resources:
       requests:
@@ -126,7 +132,7 @@ mimir:
     replicas: 1
     resources:
       requests:
-        cpu: "20m"
+        cpu: "30m"
   query_frontend:
     resources:
       requests:
@@ -150,6 +156,10 @@ mimir:
     resources:
       requests:
         cpu: "20m"
+        memory: "512Mi"
+    persistence:
+      enabled: true
+      size: 100Gi
   rollout_operator:
     resources:
       requests:
@@ -196,6 +206,7 @@ loki:
     enabled: true
     persistence:
       enabled: true
+      size: 100Gi
   distributor:
     replicas: 3
     maxUnavailable: 2
