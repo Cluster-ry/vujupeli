@@ -123,7 +123,7 @@ mimir:
     resources:
       requests:
         cpu: "100m"
-        memory: "512Mi"
+        memory: "2Gi"
   overrides_exporter:
     resources:
       requests:
@@ -132,11 +132,13 @@ mimir:
     replicas: 1
     resources:
       requests:
-        cpu: "30m"
+        cpu: "200m"
+        memory: "2Gi"
   query_frontend:
     resources:
       requests:
-        cpu: "20m"
+        cpu: "200m"
+        memory: "2Gi"
   query_scheduler:
     replicas: 1
     resources:
